@@ -1,0 +1,216 @@
+{
+  "grade": "四年级 下学期",
+  "grade_short": "四下",
+  "modules": [
+    {
+      "id": "g4b_m1",
+      "t": "My School",
+      "tc": "我们的学校",
+      "e": "🏫",
+      "words": [
+        {"w": "library", "c": "图书馆", "p": "/ˈlaɪbrəri/", "e": "📚", "s": "The library is on the second floor.", "sc": "图书馆在二楼。"},
+        {"w": "playground", "c": "操场", "p": "/ˈpleɪɡraʊnd/", "e": "🏃", "s": "We play on the playground.", "sc": "我们在操场上玩。"},
+        {"w": "garden", "c": "花园", "p": "/ˈɡɑːdn/", "e": "🌷", "s": "There are flowers in the garden.", "sc": "花园里有花。"},
+        {"w": "art room", "c": "美术教室", "p": "/ˈɑːt ruːm/", "e": "🎨", "s": "The art room is next to my classroom.", "sc": "美术教室在我教室旁边。"},
+        {"w": "music room", "c": "音乐教室", "p": "/ˈmjuːzɪk ruːm/", "e": "🎵", "s": "We sing in the music room.", "sc": "我们在音乐教室唱歌。"},
+        {"w": "computer room", "c": "计算机房", "p": "/kəmˈpjuːtə ruːm/", "e": "🖥️", "s": "The computer room is on the first floor.", "sc": "计算机房在一楼。"},
+        {"w": "teachers' office", "c": "教师办公室", "p": "/ˈtiːtʃəz ˈɒfɪs/", "e": "🗂️", "s": "Miss White is in the teachers' office.", "sc": "怀特老师在教师办公室。"},
+        {"w": "first floor", "c": "一楼", "p": "/fɜːst flɔː/", "e": "1️⃣", "s": "My classroom is on the first floor.", "sc": "我的教室在一楼。"},
+        {"w": "second floor", "c": "二楼", "p": "/ˈsekənd flɔː/", "e": "2️⃣", "s": "The library is on the second floor.", "sc": "图书馆在二楼。"},
+        {"w": "next to", "c": "紧挨着", "p": "/nekst tu/", "e": "↔️", "s": "The art room is next to the library.", "sc": "美术教室紧挨着图书馆。"}
+      ],
+      "g": ["g_where", "g_ordinal"],
+      "pat": [
+        {"e": "Where is the library? — It's on the second floor.", "c": "图书馆在哪里？——在二楼。"},
+        {"e": "Is this the teachers' office? — Yes, it is.", "c": "这是教师办公室吗？——是的。"},
+        {"e": "The art room is next to the music room.", "c": "美术教室在音乐教室旁边。"}
+      ],
+      "d": {
+        "t": "Let's talk 问路",
+        "lines": [
+          {"s": "A", "e": "Excuse me, where is the library?", "c": "打扰一下，图书馆在哪里？"},
+          {"s": "B", "e": "It's on the second floor.", "c": "在二楼。"},
+          {"s": "A", "e": "And the art room?", "c": "美术教室呢？"},
+          {"s": "B", "e": "It's next to the music room.", "c": "在音乐教室旁边。"},
+          {"s": "A", "e": "Thank you very much!", "c": "非常感谢！"},
+          {"s": "B", "e": "You're welcome. Have a nice day!", "c": "不客气。祝你愉快！"}
+        ]
+      }
+    },
+    {
+      "id": "g4b_m2",
+      "t": "Time for School",
+      "tc": "时间与作息",
+      "e": "⏰",
+      "words": [
+        {"w": "breakfast", "c": "早饭", "p": "/ˈbrekfəst/", "e": "🍳", "s": "I have breakfast at seven.", "sc": "我七点吃早饭。"},
+        {"w": "lunch", "c": "午饭", "p": "/lʌntʃ/", "e": "🍱", "s": "We have lunch at school.", "sc": "我们在学校吃午饭。"},
+        {"w": "dinner", "c": "晚饭", "p": "/ˈdɪnə/", "e": "🍲", "s": "Dinner is at six.", "sc": "晚饭在六点。"},
+        {"w": "class", "c": "课；班级", "p": "/klɑːs/", "e": "🏫", "s": "English class is at nine.", "sc": "英语课在九点。"},
+        {"w": "get up", "c": "起床", "p": "/ɡet ʌp/", "e": "🌅", "s": "I get up at six thirty.", "sc": "我六点半起床。"},
+        {"w": "go to school", "c": "去上学", "p": "/ɡəʊ tə skuːl/", "e": "🎒", "s": "I go to school at seven.", "sc": "我七点去上学。"},
+        {"w": "go home", "c": "回家", "p": "/ɡəʊ həʊm/", "e": "🏠", "s": "We go home at five.", "sc": "我们五点回家。"},
+        {"w": "go to bed", "c": "上床睡觉", "p": "/ɡəʊ tə bed/", "e": "🌙", "s": "I go to bed at nine.", "sc": "我九点睡觉。"},
+        {"w": "o'clock", "c": "……点钟", "p": "/əˈklɒk/", "e": "🕐", "s": "It's seven o'clock.", "sc": "现在七点钟。"},
+        {"w": "hurry", "c": "赶快", "p": "/ˈhʌri/", "e": "🏃", "s": "Hurry up! It's late.", "sc": "快点！要迟到了。"}
+      ],
+      "g": ["g_time", "g_present"],
+      "pat": [
+        {"e": "What time is it? — It's seven o'clock.", "c": "现在几点了？——七点。"},
+        {"e": "It's time for breakfast.", "c": "该吃早饭了。"},
+        {"e": "It's time to go to bed.", "c": "该睡觉了。"}
+      ],
+      "d": {
+        "t": "Let's talk 快点，要迟到了",
+        "lines": [
+          {"s": "A", "e": "What time is it now?", "c": "现在几点了？"},
+          {"s": "B", "e": "It's seven o'clock.", "c": "七点了。"},
+          {"s": "A", "e": "It's time for breakfast! Hurry up!", "c": "该吃早饭了！快点！"},
+          {"s": "B", "e": "OK, OK. Where is my schoolbag?", "c": "好，好。我的书包在哪里？"},
+          {"s": "A", "e": "It's on the chair. Let's go!", "c": "在椅子上。我们走吧！"},
+          {"s": "B", "e": "Wait! My English book!", "c": "等一下！我的英语书！"}
+        ]
+      }
+    },
+    {
+      "id": "g4b_m3",
+      "t": "The Weather",
+      "tc": "天气怎么样",
+      "e": "☀️",
+      "words": [
+        {"w": "sunny", "c": "晴朗的", "p": "/ˈsʌni/", "e": "☀️", "s": "It's sunny today.", "sc": "今天天气晴朗。"},
+        {"w": "rainy", "c": "下雨的", "p": "/ˈreɪni/", "e": "🌧️", "s": "It's rainy. Take an umbrella.", "sc": "下雨了，带把伞。"},
+        {"w": "cloudy", "c": "多云的", "p": "/ˈklaʊdi/", "e": "☁️", "s": "It's cloudy but warm.", "sc": "多云但很暖和。"},
+        {"w": "windy", "c": "有风的", "p": "/ˈwɪndi/", "e": "🌬️", "s": "It's windy today.", "sc": "今天风很大。"},
+        {"w": "snowy", "c": "下雪的", "p": "/ˈsnəʊi/", "e": "❄️", "s": "It's snowy in winter.", "sc": "冬天会下雪。"},
+        {"w": "hot", "c": "热的", "p": "/hɒt/", "e": "🔥", "s": "It's hot in summer.", "sc": "夏天很热。"},
+        {"w": "cold", "c": "冷的", "p": "/kəʊld/", "e": "🥶", "s": "It's cold outside.", "sc": "外面很冷。"},
+        {"w": "warm", "c": "暖和的", "p": "/wɔːm/", "e": "🌤️", "s": "It's warm in spring.", "sc": "春天很暖和。"},
+        {"w": "cool", "c": "凉爽的", "p": "/kuːl/", "e": "🍃", "s": "It's cool in autumn.", "sc": "秋天很凉爽。"},
+        {"w": "weather", "c": "天气", "p": "/ˈweðə/", "e": "🌦️", "s": "What's the weather like?", "sc": "天气怎么样？"}
+      ],
+      "g": ["g_weather", "g_be"],
+      "pat": [
+        {"e": "What's the weather like today? — It's sunny.", "c": "今天天气怎么样？——晴朗。"},
+        {"e": "Is it cold? — Yes, it is.", "c": "冷吗？——是的。"},
+        {"e": "It's rainy. Let's stay at home.", "c": "下雨了，我们待在家里吧。"}
+      ],
+      "d": {
+        "t": "Let's talk 今天天气",
+        "lines": [
+          {"s": "A", "e": "What's the weather like today?", "c": "今天天气怎么样？"},
+          {"s": "B", "e": "It's sunny and warm.", "c": "晴朗又暖和。"},
+          {"s": "A", "e": "Great! Let's play football.", "c": "太好了！我们去踢足球吧。"},
+          {"s": "B", "e": "OK! But it's windy in the afternoon.", "c": "好！不过下午会刮风。"},
+          {"s": "A", "e": "Then I need my jacket.", "c": "那我需要我的外套。"},
+          {"s": "B", "e": "Me too. Let's go!", "c": "我也是。走吧！"}
+        ]
+      }
+    },
+    {
+      "id": "g4b_m4",
+      "t": "At the Farm",
+      "tc": "在农场",
+      "e": "🐄",
+      "words": [
+        {"w": "tomato", "c": "西红柿", "p": "/təˈmɑːtəʊ/", "e": "🍅", "s": "These tomatoes are red.", "sc": "这些西红柿是红的。"},
+        {"w": "potato", "c": "土豆", "p": "/pəˈteɪtəʊ/", "e": "🥔", "s": "I like potatoes.", "sc": "我喜欢土豆。"},
+        {"w": "carrot", "c": "胡萝卜", "p": "/ˈkærət/", "e": "🥕", "s": "The rabbit eats a carrot.", "sc": "兔子吃胡萝卜。"},
+        {"w": "green beans", "c": "青豆", "p": "/ɡriːn biːnz/", "e": "🫘", "s": "Are these green beans?", "sc": "这些是青豆吗？"},
+        {"w": "horse", "c": "马", "p": "/hɔːs/", "e": "🐴", "s": "The horse can run fast.", "sc": "马跑得很快。"},
+        {"w": "cow", "c": "奶牛", "p": "/kaʊ/", "e": "🐄", "s": "The cow gives us milk.", "sc": "奶牛给我们牛奶。"},
+        {"w": "sheep", "c": "绵羊", "p": "/ʃiːp/", "e": "🐑", "s": "Those sheep are white.", "sc": "那些羊是白色的。"},
+        {"w": "hen", "c": "母鸡", "p": "/hen/", "e": "🐔", "s": "The hen has ten eggs.", "sc": "这只母鸡有十个蛋。"},
+        {"w": "duck", "c": "鸭子", "p": "/dʌk/", "e": "🦆", "s": "The ducks are in the water.", "sc": "鸭子在水中。"},
+        {"w": "farm", "c": "农场", "p": "/fɑːm/", "e": "🚜", "s": "My grandpa works on a farm.", "sc": "我爷爷在农场工作。"}
+      ],
+      "g": ["g_this_these", "g_plural"],
+      "pat": [
+        {"e": "Are these carrots? — Yes, they are.", "c": "这些是胡萝卜吗？——是的。"},
+        {"e": "Those are cows.", "c": "那些是奶牛。"},
+        {"e": "What are these? — They're tomatoes.", "c": "这些是什么？——是西红柿。"}
+      ],
+      "d": {
+        "t": "Let's talk 参观农场",
+        "lines": [
+          {"s": "A", "e": "Look at the farm!", "c": "看这个农场！"},
+          {"s": "B", "e": "Are these carrots?", "c": "这些是胡萝卜吗？"},
+          {"s": "A", "e": "Yes, they are. And those are tomatoes.", "c": "是的。那些是西红柿。"},
+          {"s": "B", "e": "What are those?", "c": "那些是什么？"},
+          {"s": "A", "e": "They're cows. Listen! Moo!", "c": "是奶牛。听！哞！"},
+          {"s": "B", "e": "Ha ha! I like this farm.", "c": "哈哈！我喜欢这个农场。"}
+        ]
+      }
+    },
+    {
+      "id": "g4b_m5",
+      "t": "Whose Clothes?",
+      "tc": "这是谁的衣服",
+      "e": "👚",
+      "words": [
+        {"w": "gloves", "c": "手套", "p": "/ɡlʌvz/", "e": "🧤", "s": "Whose gloves are these?", "sc": "这是谁的手套？"},
+        {"w": "scarf", "c": "围巾", "p": "/skɑːf/", "e": "🧣", "s": "This scarf is mine.", "sc": "这条围巾是我的。"},
+        {"w": "umbrella", "c": "雨伞", "p": "/ʌmˈbrelə/", "e": "☂️", "s": "Is this your umbrella?", "sc": "这是你的雨伞吗？"},
+        {"w": "sunglasses", "c": "太阳镜", "p": "/ˈsʌnɡlɑːsɪz/", "e": "🕶️", "s": "Those sunglasses are his.", "sc": "那副太阳镜是他的。"},
+        {"w": "dress", "c": "连衣裙", "p": "/dres/", "e": "👗", "s": "Whose dress is this?", "sc": "这是谁的连衣裙？"},
+        {"w": "shirt", "c": "衬衫", "p": "/ʃɜːt/", "e": "👔", "s": "The blue shirt is yours.", "sc": "这件蓝衬衫是你的。"},
+        {"w": "skirt", "c": "短裙", "p": "/skɜːt/", "e": "👗", "s": "Her skirt is so pretty.", "sc": "她的裙子真漂亮。"},
+        {"w": "socks", "c": "袜子", "p": "/sɒks/", "e": "🧦", "s": "These socks are mine.", "sc": "这些袜子是我的。"},
+        {"w": "hat", "c": "帽子", "p": "/hæt/", "e": "👒", "s": "Whose hat is on the bed?", "sc": "床上是谁的帽子？"},
+        {"w": "shoes", "c": "鞋子", "p": "/ʃuːz/", "e": "👟", "s": "Are these shoes yours?", "sc": "这双鞋是你的吗？"}
+      ],
+      "g": ["g_poss", "g_this_these"],
+      "pat": [
+        {"e": "Whose dress is this? — It's mine.", "c": "这是谁的连衣裙？——是我的。"},
+        {"e": "Whose gloves are these? — They're Amy's.", "c": "这是谁的手套？——是艾米的。"},
+        {"e": "Is this yours? — No, it's his.", "c": "这是你的吗？——不，是他的。"}
+      ],
+      "d": {
+        "t": "Let's talk 谁的衣服",
+        "lines": [
+          {"s": "A", "e": "Whose scarf is this?", "c": "这是谁的围巾？"},
+          {"s": "B", "e": "It's mine. Thank you!", "c": "是我的。谢谢！"},
+          {"s": "A", "e": "And whose gloves are these?", "c": "那这些手套是谁的？"},
+          {"s": "B", "e": "They're Amy's. Her gloves are pink.", "c": "是艾米的。她的手套是粉色的。"},
+          {"s": "A", "e": "OK. Let's put them in her bag.", "c": "好。我们把它们放进她的书包吧。"},
+          {"s": "B", "e": "Good idea!", "c": "好主意！"}
+        ]
+      }
+    },
+    {
+      "id": "g4b_m6",
+      "t": "Go Shopping",
+      "tc": "购物",
+      "e": "🛍️",
+      "words": [
+        {"w": "shop", "c": "商店；购物", "p": "/ʃɒp/", "e": "🏬", "s": "Let's go to the shop.", "sc": "我们去商店吧。"},
+        {"w": "buy", "c": "买", "p": "/baɪ/", "e": "🛒", "s": "I want to buy a bag.", "sc": "我想买一个书包。"},
+        {"w": "cheap", "c": "便宜的", "p": "/tʃiːp/", "e": "🪙", "s": "This one is cheap.", "sc": "这个很便宜。"},
+        {"w": "expensive", "c": "昂贵的", "p": "/ɪkˈspensɪv/", "e": "💸", "s": "That coat is expensive.", "sc": "那件外套很贵。"},
+        {"w": "pretty", "c": "漂亮的", "p": "/ˈprɪti/", "e": "🌸", "s": "What a pretty dress!", "sc": "多么漂亮的连衣裙！"},
+        {"w": "size", "c": "尺码", "p": "/saɪz/", "e": "📏", "s": "What size are your shoes?", "sc": "你的鞋是几码？"},
+        {"w": "money", "c": "钱", "p": "/ˈmʌni/", "e": "💰", "s": "I have ten yuan.", "sc": "我有十元钱。"},
+        {"w": "yuan", "c": "元（人民币）", "p": "/jyˈæn/", "e": "💴", "s": "It's twenty yuan.", "sc": "这个二十元。"},
+        {"w": "bag", "c": "包", "p": "/bæɡ/", "e": "👜", "s": "I like this blue bag.", "sc": "我喜欢这个蓝色的包。"},
+        {"w": "shoes", "c": "鞋子", "p": "/ʃuːz/", "e": "👟", "s": "How much are these shoes?", "sc": "这双鞋多少钱？"}
+      ],
+      "g": ["g_howmuch", "g_plural"],
+      "pat": [
+        {"e": "How much is it? — It's twenty yuan.", "c": "多少钱？——二十元。"},
+        {"e": "Can I help you? — Yes, I'd like a bag.", "c": "需要帮忙吗？——是的，我想要一个包。"},
+        {"e": "It's cheap. I'll take it.", "c": "很便宜。我买了。"}
+      ],
+      "d": {
+        "t": "Let's talk 买书包",
+        "lines": [
+          {"s": "A", "e": "Can I help you?", "c": "需要帮忙吗？"},
+          {"s": "B", "e": "Yes. How much is this bag?", "c": "是的。这个包多少钱？"},
+          {"s": "A", "e": "It's forty yuan.", "c": "四十元。"},
+          {"s": "B", "e": "It's cheap! I'll take it.", "c": "很便宜！我买了。"},
+          {"s": "A", "e": "Here you are. Anything else?", "c": "给你。还要别的吗？"},
+          {"s": "B", "e": "No, thank you. Goodbye!", "c": "不用了，谢谢。再见！"}
+        ]
+      }
+    }
+  ]
+}
