@@ -1,0 +1,437 @@
+{
+  "grammar": [
+    {
+      "id": "g_be",
+      "title": "be 动词：am / is / are",
+      "sub": "介绍自己、介绍别人，都靠它",
+      "level": "三上",
+      "emoji": "🧩",
+      "points": [
+        {"t": "怎么选？", "d": "我用 am，你用 are，is 跟着他、她、它；单数名词用 is，复数名词都用 are。"},
+        {"t": "变成问句", "d": "把 am / is / are 放到句子开头，句末加问号。回答用 Yes, I am. / No, I'm not."},
+        {"t": "变成否定", "d": "在 am / is / are 后面加 not：is not = isn't，are not = aren't。"}
+      ],
+      "examples": [
+        {"e": "I am a student.", "c": "我是一名学生。"},
+        {"e": "She is my friend.", "c": "她是我的朋友。"},
+        {"e": "They are my parents.", "c": "他们是我的父母。"},
+        {"e": "Is he your brother? — Yes, he is.", "c": "他是你哥哥吗？——是的。"}
+      ],
+      "quiz": [
+        {"q": "I ___ a boy.", "o": ["am", "is", "are", "be"], "a": 0, "why": "主语是 I，用 am。"},
+        {"q": "She ___ my teacher.", "o": ["am", "is", "are", "be"], "a": 1, "why": "she 是第三人称单数，用 is。"},
+        {"q": "They ___ my friends.", "o": ["am", "is", "are", "be"], "a": 2, "why": "they 是复数，用 are。"},
+        {"q": "___ you Amy?", "o": ["Am", "Is", "Are", "Do"], "a": 2, "why": "主语 you 提问时用 Are 开头。"},
+        {"q": "He ___ tall. He is short.", "o": ["is", "isn't", "aren't", "am not"], "a": 1, "why": "后半句说他很矮，所以前面要用否定 isn't。"}
+      ]
+    },
+    {
+      "id": "g_pron",
+      "title": "人称代词：I / you / he / she / it",
+      "sub": "说清“谁”，句子才不乱",
+      "level": "三上",
+      "emoji": "🙋",
+      "points": [
+        {"t": "主格", "d": "I（我）、you（你/你们）、he（他）、she（她）、it（它）、we（我们）、they（他们）。它们放在句子开头做主语。"},
+        {"t": "he 还是 she？", "d": "男孩、男人用 he；女孩、女人用 she；动物或东西用 it。"},
+        {"t": "my / your / his / her", "d": "表示“谁的”：my 我的，your 你的，his 他的，her 她的。"}
+      ],
+      "examples": [
+        {"e": "He is my brother. She is my sister.", "c": "他是我哥哥，她是我妹妹。"},
+        {"e": "It is a cat. It is cute.", "c": "它是一只猫，它很可爱。"},
+        {"e": "This is her bag. That is his book.", "c": "这是她的包，那是他的书。"}
+      ],
+      "quiz": [
+        {"q": "My mother is a nurse. ___ is kind.", "o": ["He", "She", "It", "They"], "a": 1, "why": "母亲是女性，用 She。"},
+        {"q": "Look at the dog. ___ is black.", "o": ["He", "She", "It", "We"], "a": 2, "why": "动物用 it。"},
+        {"q": "This is Amy's dress. It's ___ dress.", "o": ["his", "her", "my", "your"], "a": 1, "why": "Amy 是女孩，用 her。"},
+        {"q": "Tom is my friend. ___ is nine.", "o": ["She", "He", "It", "I"], "a": 1, "why": "Tom 是男孩，用 He。"},
+        {"q": "I have a pen. ___ pen is new.", "o": ["My", "His", "Her", "Your"], "a": 0, "why": "主语是 I，对应 my。"}
+      ]
+    },
+    {
+      "id": "g_a_an",
+      "title": "a 还是 an？",
+      "sub": "一个东西前面加什么",
+      "level": "三上",
+      "emoji": "1️⃣",
+      "points": [
+        {"t": "看发音，不看字母", "d": "后面单词的第一个音是元音（像 a、e、i、o、u 的音）就用 an，其他用 a。"},
+        {"t": "常见例子", "d": "an apple, an egg, an orange, an elephant, an ice cream；a book, a cat, a pen, a ruler。"},
+        {"t": "复数就不用", "d": "两个以上不用 a / an：two books, three apples。"}
+      ],
+      "examples": [
+        {"e": "I have an apple and a banana.", "c": "我有一个苹果和一根香蕉。"},
+        {"e": "It is an elephant.", "c": "它是一头大象。"},
+        {"e": "She has a red bag.", "c": "她有一个红色的包。"}
+      ],
+      "quiz": [
+        {"q": "I see ___ elephant.", "o": ["a", "an", "the", "/"], "a": 1, "why": "elephant 以元音音素开头，用 an。"},
+        {"q": "This is ___ book.", "o": ["a", "an", "two", "/"], "a": 0, "why": "book 以辅音开头，用 a。"},
+        {"q": "I'd like ___ ice cream.", "o": ["a", "an", "some", "many"], "a": 1, "why": "ice 以元音音素开头，用 an。"},
+        {"q": "There are three ___ on the desk.", "o": ["book", "a book", "books", "an book"], "a": 2, "why": "three 后面要用复数 books。"},
+        {"q": "He is ___ tall boy.", "o": ["a", "an", "the", "/"], "a": 0, "why": "tall 以辅音开头，用 a。"}
+      ]
+    },
+    {
+      "id": "g_plural",
+      "title": "名词复数：-s 还是 -es",
+      "sub": "两个以上就要“变身”",
+      "level": "三下",
+      "emoji": "👥",
+      "points": [
+        {"t": "一般加 -s", "d": "book → books, apple → apples, cat → cats。"},
+        {"t": "特殊加 -es", "d": "以 s、x、ch、sh 结尾的加 -es：box → boxes, bus → buses。"},
+        {"t": "不规则变化", "d": "foot → feet, child → children, man → men, woman → women, sheep → sheep。"}
+      ],
+      "examples": [
+        {"e": "I have two apples and three books.", "c": "我有两个苹果和三本书。"},
+        {"e": "There are many children in the park.", "c": "公园里有很多孩子。"},
+        {"e": "These boxes are heavy.", "c": "这些箱子很重。"}
+      ],
+      "quiz": [
+        {"q": "I have two ___.", "o": ["book", "books", "bookes", "a book"], "a": 1, "why": "book 直接加 -s。"},
+        {"q": "There are three ___ in the box.", "o": ["boxs", "boxes", "box", "boxies"], "a": 1, "why": "box 以 x 结尾，加 -es。"},
+        {"q": "Look at those ___. They are big.", "o": ["foot", "foots", "feet", "feets"], "a": 2, "why": "foot 的复数是 feet。"},
+        {"q": "How many ___ are there?", "o": ["child", "childs", "children", "childes"], "a": 2, "why": "child 的复数是 children。"},
+        {"q": "Ten ___ are on the farm.", "o": ["sheep", "sheeps", "sheepes", "a sheep"], "a": 0, "why": "sheep 单复数同形。"}
+      ]
+    },
+    {
+      "id": "g_colour",
+      "title": "What colour…? 说颜色",
+      "sub": "把世界说成彩色的",
+      "level": "三上",
+      "emoji": "🎨",
+      "points": [
+        {"t": "问颜色", "d": "What colour is it? 回答：It's red / blue / green."},
+        {"t": "颜色词放名词前", "d": "a red apple（一个红苹果），two blue kites（两只蓝色风筝）。"},
+        {"t": "复数要用 are", "d": "What colour are they? — They're yellow."}
+      ],
+      "examples": [
+        {"e": "What colour is your bag? — It's blue.", "c": "你的书包是什么颜色？——蓝色的。"},
+        {"e": "I see a red apple and a yellow banana.", "c": "我看见一个红苹果和一根黄香蕉。"},
+        {"e": "The sky is blue. The grass is green.", "c": "天空是蓝色的，草是绿色的。"}
+      ],
+      "quiz": [
+        {"q": "What colour ___ the kite?", "o": ["is", "are", "am", "do"], "a": 0, "why": "kite 是单数，用 is。"},
+        {"q": "The grass is ___.", "o": ["red", "green", "black", "pink"], "a": 1, "why": "草是绿色的。"},
+        {"q": "I have two ___ kites.", "o": ["blue", "blues", "a blue", "the blue"], "a": 0, "why": "颜色词修饰名词，不加 -s。"},
+        {"q": "What colour are they? — ___ yellow.", "o": ["It's", "They're", "He's", "She's"], "a": 1, "why": "they 是复数，用 They're。"},
+        {"q": "An orange is ___.", "o": ["orange", "green", "white", "blue"], "a": 0, "why": "橙子是橙色的。"}
+      ]
+    },
+    {
+      "id": "g_number",
+      "title": "How many / How old",
+      "sub": "问数量、问年龄",
+      "level": "三上",
+      "emoji": "🔢",
+      "points": [
+        {"t": "问数量", "d": "How many + 复数名词？ 回答直接说数字，或数字 + 名词。"},
+        {"t": "问年龄", "d": "How old are you? — I'm nine (years old)."},
+        {"t": "11-20 的拼写", "d": "eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty。注意 thirteen、fifteen、eighteen 的变化。"}
+      ],
+      "examples": [
+        {"e": "How many books do you have? — Five.", "c": "你有多少本书？——五本。"},
+        {"e": "How old is your sister? — She's seven.", "c": "你妹妹几岁？——七岁。"},
+        {"e": "There are fifteen students in the room.", "c": "房间里有十五个学生。"}
+      ],
+      "quiz": [
+        {"q": "How many ___ do you have?", "o": ["pen", "pens", "a pen", "penes"], "a": 1, "why": "How many 后面用复数名词。"},
+        {"q": "How old ___ you?", "o": ["is", "am", "are", "do"], "a": 2, "why": "主语是 you，用 are。"},
+        {"q": "12 的英文是 ___。", "o": ["twelve", "twelfth", "twelv", "twenteen"], "a": 0, "why": "12 = twelve。"},
+        {"q": "15 的英文是 ___。", "o": ["fiveteen", "fifteen", "fifty", "fiveteen"], "a": 1, "why": "15 = fifteen。"},
+        {"q": "— How old is he? — ___ ten.", "o": ["He's", "She's", "It's", "They're"], "a": 0, "why": "he 对应 He's。"}
+      ]
+    },
+    {
+      "id": "g_where",
+      "title": "Where is…? 与 in / on / under",
+      "sub": "东西到底在哪儿",
+      "level": "三下",
+      "emoji": "📦",
+      "points": [
+        {"t": "三个方位词", "d": "in 在……里面；on 在……上面；under 在……下面。"},
+        {"t": "问物品位置", "d": "Where is my ball? — It's under the desk. 复数用 Where are…? — They're…"},
+        {"t": "一般疑问句", "d": "Is it in the box? — Yes, it is. / No, it isn't."}
+      ],
+      "examples": [
+        {"e": "The cat is under the chair.", "c": "猫在椅子下面。"},
+        {"e": "Where are my shoes? — They're on the bed.", "c": "我的鞋在哪里？——在床上。"},
+        {"e": "Is the book in your bag? — No, it isn't.", "c": "书在你的包里吗？——不在。"}
+      ],
+      "quiz": [
+        {"q": "The pen is ___ the box. (在里面)", "o": ["in", "on", "under", "next"], "a": 0, "why": "在里面用 in。"},
+        {"q": "My bag is ___ the desk. (在桌上)", "o": ["in", "on", "under", "to"], "a": 1, "why": "在……上面用 on。"},
+        {"q": "The ball is ___ the bed. (在床下)", "o": ["in", "on", "under", "at"], "a": 2, "why": "在……下面用 under。"},
+        {"q": "Where ___ my socks?", "o": ["is", "are", "am", "do"], "a": 1, "why": "socks 是复数，用 are。"},
+        {"q": "— Is it on the chair? — No, ___.", "o": ["it is", "it isn't", "they aren't", "I'm not"], "a": 1, "why": "否定回答用 No, it isn't。"}
+      ]
+    },
+    {
+      "id": "g_some",
+      "title": "some 和 I'd like",
+      "sub": "点餐、要东西的礼貌说法",
+      "level": "三下",
+      "emoji": "🥛",
+      "points": [
+        {"t": "some 的用法", "d": "some 表示“一些”，后面接不可数名词（water, milk, juice, bread, rice）或复数名词（apples, eggs）。"},
+        {"t": "I'd like…", "d": "I'd like = I would like，比 I want 更礼貌，意思是“我想要……”。"},
+        {"t": "Here you are.", "d": "递东西时说 Here you are.（给你）；对方说 Thank you."}
+      ],
+      "examples": [
+        {"e": "I'd like some juice, please.", "c": "我想要一些果汁。"},
+        {"e": "Would you like some bread? — Yes, please.", "c": "你想吃点面包吗？——好的，谢谢。"},
+        {"e": "Can I have some water? — Here you are.", "c": "我可以喝点水吗？——给你。"}
+      ],
+      "quiz": [
+        {"q": "I'd like ___ milk, please.", "o": ["a", "some", "many", "an"], "a": 1, "why": "milk 不可数，用 some。"},
+        {"q": "Would you like ___ apples?", "o": ["some", "a", "an", "much"], "a": 0, "why": "some 也可修饰复数名词。"},
+        {"q": "— Here you are. — ___", "o": ["You're welcome.", "Thank you.", "Goodbye.", "I'm sorry."], "a": 1, "why": "别人递东西给你，要说 Thank you."},
+        {"q": "I'd like ___ egg.", "o": ["some", "a", "an", "many"], "a": 2, "why": "egg 是单数且以元音音素开头，用 an。"},
+        {"q": "Have ___ bread.", "o": ["a", "an", "some", "many"], "a": 2, "why": "bread 不可数，用 some。"}
+      ]
+    },
+    {
+      "id": "g_this_these",
+      "title": "this / that / these / those",
+      "sub": "近的远的、一个多个",
+      "level": "四上",
+      "emoji": "👉",
+      "points": [
+        {"t": "近和远", "d": "this（这个，近）、that（那个，远）；复数：these（这些，近）、those（那些，远）。"},
+        {"t": "be 动词搭配", "d": "this / that 配 is；these / those 配 are。"},
+        {"t": "常见句型", "d": "What's this? — It's a duck. / What are those? — They're cows."}
+      ],
+      "examples": [
+        {"e": "This is my new bag.", "c": "这是我的新书包。"},
+        {"e": "Those are cows on the farm.", "c": "那些是农场上的奶牛。"},
+        {"e": "Are these carrots? — Yes, they are.", "c": "这些是胡萝卜吗？——是的。"}
+      ],
+      "quiz": [
+        {"q": "___ is my pen. (近处一个)", "o": ["This", "These", "Those", "They"], "a": 0, "why": "近处单数用 This。"},
+        {"q": "___ are my friends. (远处一些)", "o": ["This", "That", "Those", "It"], "a": 2, "why": "远处复数用 Those。"},
+        {"q": "What are ___? — They're tomatoes.", "o": ["this", "that", "these", "it"], "a": 2, "why": "回答用 They're，说明问的是复数 these。"},
+        {"q": "___ that your hat?", "o": ["Is", "Are", "Am", "Do"], "a": 0, "why": "that 是单数，用 Is。"},
+        {"q": "These ___ my shoes.", "o": ["is", "am", "are", "be"], "a": 2, "why": "these 是复数，用 are。"}
+      ]
+    },
+    {
+      "id": "g_there",
+      "title": "There is / There are",
+      "sub": "某地“有”什么",
+      "level": "四上",
+      "emoji": "🏫",
+      "points": [
+        {"t": "单数用 is", "d": "There is a blackboard in the classroom.（一间教室有一块黑板）"},
+        {"t": "复数用 are", "d": "There are many pictures on the wall."},
+        {"t": "就近原则", "d": "There is a book and two pens. 靠近 is 的是单数 book，所以用 is。"}
+      ],
+      "examples": [
+        {"e": "There is a computer on the desk.", "c": "桌上有一台电脑。"},
+        {"e": "There are three bedrooms in my home.", "c": "我家有三个卧室。"},
+        {"e": "Is there a library in your school? — Yes, there is.", "c": "你们学校有图书馆吗？——有。"}
+      ],
+      "quiz": [
+        {"q": "There ___ a cat under the chair.", "o": ["is", "are", "am", "have"], "a": 0, "why": "a cat 是单数，用 is。"},
+        {"q": "There ___ two books on the desk.", "o": ["is", "are", "am", "has"], "a": 1, "why": "two books 是复数，用 are。"},
+        {"q": "___ there a garden in your school?", "o": ["Is", "Are", "Do", "Does"], "a": 0, "why": "a garden 单数，用 Is there…?"},
+        {"q": "There ___ a pen and three books.", "o": ["is", "are", "am", "be"], "a": 0, "why": "就近原则，a pen 是单数，用 is。"},
+        {"q": "There are many ___ on the wall.", "o": ["picture", "pictures", "a picture", "picture's"], "a": 1, "why": "many 后面用复数。"}
+      ]
+    },
+    {
+      "id": "g_have",
+      "title": "have / has 与外貌描述",
+      "sub": "他长什么样？他有什么？",
+      "level": "四上",
+      "emoji": "💪",
+      "points": [
+        {"t": "have 还是 has", "d": "I / you / we / they 用 have；he / she / it 用 has。"},
+        {"t": "描述外貌", "d": "She has long hair. He has glasses. 用 has 表示“长着、戴着”。"},
+        {"t": "is 和 has 的区别", "d": "He is tall.（他很高，用形容词）He has short hair.（他有短头发，用名词）"}
+      ],
+      "examples": [
+        {"e": "I have two big eyes.", "c": "我有两只大眼睛。"},
+        {"e": "She has long hair and glasses.", "c": "她有长头发，戴着眼镜。"},
+        {"e": "My friend is tall and strong.", "c": "我的朋友又高又壮。"}
+      ],
+      "quiz": [
+        {"q": "He ___ short hair.", "o": ["have", "has", "is", "are"], "a": 1, "why": "he 用 has。"},
+        {"q": "They ___ many books.", "o": ["has", "have", "is", "am"], "a": 1, "why": "they 用 have。"},
+        {"q": "She ___ tall and thin.", "o": ["have", "has", "is", "are"], "a": 2, "why": "tall 是形容词，用 is。"},
+        {"q": "My sister ___ long hair.", "o": ["have", "has", "is", "are"], "a": 1, "why": "my sister 是第三人称单数，用 has。"},
+        {"q": "I ___ a new bike.", "o": ["has", "have", "is", "am"], "a": 1, "why": "I 用 have。"}
+      ]
+    },
+    {
+      "id": "g_would",
+      "title": "What would you like?",
+      "sub": "点餐时最常用的一句",
+      "level": "四上",
+      "emoji": "🍜",
+      "points": [
+        {"t": "问句", "d": "What would you like? 你想要什么？回答：I'd like some noodles.（I'd = I would）"},
+        {"t": "礼貌邀请", "d": "Would you like some soup? — Yes, please. / No, thanks."},
+        {"t": "Help yourself!", "d": "请随便吃！这是主人招待客人时说的话。"}
+      ],
+      "examples": [
+        {"e": "What would you like? — I'd like some beef.", "c": "你想要什么？——我想要些牛肉。"},
+        {"e": "Would you like some rice? — No, thanks.", "c": "你想要些米饭吗？——不用，谢谢。"},
+        {"e": "Dinner is ready. Help yourself!", "c": "晚饭好了，请随便吃！"}
+      ],
+      "quiz": [
+        {"q": "— What would you like? — ___ like some soup.", "o": ["I", "I'd", "I'm", "I've"], "a": 1, "why": "回答用 I'd like…。"},
+        {"q": "Would you like ___ noodles?", "o": ["a", "an", "some", "much"], "a": 2, "why": "noodles 是复数，用 some。"},
+        {"q": "— Would you like some cake? — Yes, ___", "o": ["please", "thanks", "sorry", "you"], "a": 0, "why": "接受时用 Yes, please."},
+        {"q": "Dinner is ready. ___ yourself!", "o": ["Help", "Have", "Eat", "Take"], "a": 0, "why": "固定说法 Help yourself!（请随便吃）"},
+        {"q": "I'd like some ___, please.", "o": ["noodle", "noodles", "a noodle", "noodle's"], "a": 1, "why": "noodles 常用复数。"}
+      ]
+    },
+    {
+      "id": "g_poss",
+      "title": "谁的？'s 与 mine / yours",
+      "sub": "名词所有格和物主代词",
+      "level": "四上",
+      "emoji": "🔑",
+      "points": [
+        {"t": "人名 + 's", "d": "Amy's bag（艾米的包），my father's job（我爸爸的工作）。"},
+        {"t": "名词性物主代词", "d": "mine 我的，yours 你的，his 他的，hers 她的，ours 我们的，theirs 他们的。后面不再加名词。"},
+        {"t": "提问", "d": "Whose book is this? — It's mine. / Whose shoes are these? — They're his."}
+      ],
+      "examples": [
+        {"e": "Whose dress is this? — It's Amy's.", "c": "这是谁的连衣裙？——是艾米的。"},
+        {"e": "This scarf is mine.", "c": "这条围巾是我的。"},
+        {"e": "What's your father's job?", "c": "你爸爸的工作是什么？"}
+      ],
+      "quiz": [
+        {"q": "This is ___ bag. (艾米的)", "o": ["Amy", "Amy's", "Amys", "Amy is"], "a": 1, "why": "人名后加 's 表示“某人的”。"},
+        {"q": "Whose pen is this? — It's ___.", "o": ["my", "me", "mine", "I"], "a": 2, "why": "句末单独用 mine。"},
+        {"q": "Are these shoes ___? (你的)", "o": ["your", "yours", "you", "your's"], "a": 1, "why": "句末单独用 yours。"},
+        {"q": "This is ___ room. (我哥哥的)", "o": ["my brother", "my brother's", "my brothers", "my brother is"], "a": 1, "why": "表示“哥哥的”要加 's。"},
+        {"q": "Whose gloves ___ these?", "o": ["is", "are", "am", "do"], "a": 1, "why": "gloves 是复数，用 are。"}
+      ]
+    },
+    {
+      "id": "g_ordinal",
+      "title": "楼层与序数词",
+      "sub": "first floor 还是 one floor？",
+      "level": "四下",
+      "emoji": "🏢",
+      "points": [
+        {"t": "序数词", "d": "first 第一、second 第二、third 第三，后面常接 floor（楼层）。"},
+        {"t": "说在第几层", "d": "on the first floor（在一楼）、on the second floor（在二楼）。"},
+        {"t": "问位置", "d": "Where is the library? — It's on the second floor. 也可以用 It's next to…"}
+      ],
+      "examples": [
+        {"e": "My classroom is on the first floor.", "c": "我的教室在一楼。"},
+        {"e": "The library is on the second floor.", "c": "图书馆在二楼。"},
+        {"e": "The art room is next to the music room.", "c": "美术教室在音乐教室旁边。"}
+      ],
+      "quiz": [
+        {"q": "My classroom is on the ___ floor.", "o": ["one", "first", "two", "three"], "a": 1, "why": "表示第几层要用序数词 first。"},
+        {"q": "The library is on the ___ floor.", "o": ["second", "two", "twice", "seconds"], "a": 0, "why": "二楼是 the second floor。"},
+        {"q": "The art room is ___ to the library.", "o": ["next", "near", "on", "in"], "a": 0, "why": "next to 表示“紧挨着”。"},
+        {"q": "___ is the teachers' office?", "o": ["Where", "What", "Who", "How"], "a": 0, "why": "问地点用 Where。"},
+        {"q": "Is this the music room? — No, ___.", "o": ["it is", "it isn't", "they aren't", "I'm not"], "a": 1, "why": "单数否定回答用 it isn't。"}
+      ]
+    },
+    {
+      "id": "g_time",
+      "title": "What time is it? 与 It's time for…",
+      "sub": "几点了？该做什么了",
+      "level": "四下",
+      "emoji": "⏰",
+      "points": [
+        {"t": "问时间", "d": "What time is it? — It's seven o'clock. / It's six thirty."},
+        {"t": "整点与半点", "d": "整点加 o'clock；半点用 half past six 或直接说 six thirty。"},
+        {"t": "该做某事了", "d": "It's time for + 名词（breakfast / class）；It's time to + 动词（go to bed）。"}
+      ],
+      "examples": [
+        {"e": "What time is it? — It's seven o'clock.", "c": "现在几点了？——七点。"},
+        {"e": "It's time for breakfast.", "c": "该吃早饭了。"},
+        {"e": "It's time to go to bed.", "c": "该睡觉了。"}
+      ],
+      "quiz": [
+        {"q": "— What time is it? — ___ seven o'clock.", "o": ["It's", "They're", "He's", "I'm"], "a": 0, "why": "问时间用 It's 回答。"},
+        {"q": "It's time ___ breakfast.", "o": ["for", "to", "at", "in"], "a": 0, "why": "for 后面接名词 breakfast。"},
+        {"q": "It's time ___ go to school.", "o": ["for", "to", "at", "on"], "a": 1, "why": "to 后面接动词 go。"},
+        {"q": "I ___ at six thirty every morning.", "o": ["get up", "gets up", "getting up", "got up"], "a": 0, "why": "主语 I 用动词原形 get up。"},
+        {"q": "Hurry up! ___ late.", "o": ["It's", "They're", "I'm", "You"], "a": 0, "why": "说时间晚用 It's late。"}
+      ]
+    },
+    {
+      "id": "g_weather",
+      "title": "天气：It's sunny / rainy",
+      "sub": "用 it 来说天气",
+      "level": "四下",
+      "emoji": "🌦️",
+      "points": [
+        {"t": "固定用 it", "d": "说天气时主语总是 it：It's sunny. It's cold."},
+        {"t": "问天气", "d": "What's the weather like today? 或 How's the weather?"},
+        {"t": "天气 + 活动", "d": "It's rainy. Let's stay at home. It's sunny. Let's play football."}
+      ],
+      "examples": [
+        {"e": "What's the weather like today? — It's cloudy.", "c": "今天天气怎么样？——多云。"},
+        {"e": "It's cold outside. Wear a coat.", "c": "外面很冷，穿件外套。"},
+        {"e": "It's hot in summer.", "c": "夏天很热。"}
+      ],
+      "quiz": [
+        {"q": "— What's the weather like? — ___ sunny.", "o": ["It's", "Is", "It", "They're"], "a": 0, "why": "回答天气用 It's + 形容词。"},
+        {"q": "It's ___. Take an umbrella.", "o": ["sunny", "rainy", "windy", "cold"], "a": 1, "why": "要带伞说明下雨，用 rainy。"},
+        {"q": "It's hot ___ summer.", "o": ["in", "on", "at", "for"], "a": 0, "why": "季节前用 in。"},
+        {"q": "Is it cold today? — Yes, ___.", "o": ["it is", "it isn't", "they are", "I am"], "a": 0, "why": "肯定回答用 Yes, it is."},
+        {"q": "It's snowy. Let's ___ a snowman.", "o": ["make", "makes", "making", "made"], "a": 0, "why": "Let's 后面用动词原形。"}
+      ]
+    },
+    {
+      "id": "g_howmuch",
+      "title": "How much 问价钱",
+      "sub": "购物必备句型",
+      "level": "四下",
+      "emoji": "💰",
+      "points": [
+        {"t": "问价格", "d": "How much is it?（单数）How much are they?（复数）"},
+        {"t": "回答", "d": "It's twenty yuan. / They're fifty yuan. yuan 不加 -s。"},
+        {"t": "购物用语", "d": "Can I help you? — Yes, I'd like… / I'll take it.（我买了）"}
+      ],
+      "examples": [
+        {"e": "How much is this bag? — It's forty yuan.", "c": "这个包多少钱？——四十元。"},
+        {"e": "How much are these shoes? — They're fifty yuan.", "c": "这双鞋多少钱？——五十元。"},
+        {"e": "It's cheap. I'll take it.", "c": "很便宜，我买了。"}
+      ],
+      "quiz": [
+        {"q": "How much ___ this book?", "o": ["is", "are", "am", "do"], "a": 0, "why": "this book 是单数，用 is。"},
+        {"q": "How much ___ these gloves?", "o": ["is", "are", "am", "does"], "a": 1, "why": "these gloves 是复数，用 are。"},
+        {"q": "— How much is it? — ___ twenty yuan.", "o": ["It's", "They're", "He's", "I'm"], "a": 0, "why": "单数物品用 It's。"},
+        {"q": "— Can I help you? — ___", "o": ["Yes, I'd like a bag.", "You're welcome.", "I'm fine.", "Nice to meet you."], "a": 0, "why": "店员问需要什么，回答想买的东西。"},
+        {"q": "It's too ___. I can't buy it.", "o": ["cheap", "expensive", "pretty", "nice"], "a": 1, "why": "买不起是因为太贵。"}
+      ]
+    },
+    {
+      "id": "g_present",
+      "title": "一般现在时：I like / He likes",
+      "sub": "说习惯和喜欢的事",
+      "level": "四上",
+      "emoji": "⏳",
+      "points": [
+        {"t": "基本用法", "d": "表示经常发生的事或喜好：I like apples. We go to school at seven."},
+        {"t": "第三人称单数加 -s", "d": "he / she / it 后面的动词要加 -s 或 -es：He likes fish. She goes home at five."},
+        {"t": "否定与提问用 do / does", "d": "I don't like eggs. He doesn't like eggs. Do you like apples? Does she like fish?"}
+      ],
+      "examples": [
+        {"e": "I like apples. He likes bananas.", "c": "我喜欢苹果。他喜欢香蕉。"},
+        {"e": "She goes to school at seven.", "c": "她七点去上学。"},
+        {"e": "Do you like fish? — No, I don't.", "c": "你喜欢鱼吗？——不，我不喜欢。"}
+      ],
+      "quiz": [
+        {"q": "He ___ apples.", "o": ["like", "likes", "liking", "to like"], "a": 1, "why": "he 后面动词加 -s。"},
+        {"q": "I ___ fish.", "o": ["likes", "like", "liking", "am like"], "a": 1, "why": "I 后面用动词原形。"},
+        {"q": "She ___ home at five.", "o": ["go", "goes", "going", "to go"], "a": 1, "why": "she 后面 go 变 goes。"},
+        {"q": "___ you like pears?", "o": ["Do", "Does", "Is", "Are"], "a": 0, "why": "主语 you 用 Do 提问。"},
+        {"q": "He ___ like eggs.", "o": ["don't", "doesn't", "isn't", "aren't"], "a": 1, "why": "第三人称单数否定用 doesn't。"}
+      ]
+    }
+  ]
+}
