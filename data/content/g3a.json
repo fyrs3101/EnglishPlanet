@@ -1,0 +1,216 @@
+{
+  "grade": "三年级 上学期",
+  "grade_short": "三上",
+  "modules": [
+    {
+      "id": "g3a_m1",
+      "t": "Hello & Names",
+      "tc": "打招呼 · 自我介绍",
+      "e": "👋",
+      "words": [
+        {"w": "hello", "c": "你好", "p": "/həˈləʊ/", "e": "👋", "s": "Hello! I'm Mike.", "sc": "你好！我是迈克。"},
+        {"w": "hi", "c": "嗨（你好）", "p": "/haɪ/", "e": "🙋", "s": "Hi, Sarah!", "sc": "嗨，萨拉！"},
+        {"w": "goodbye", "c": "再见", "p": "/ˌɡʊdˈbaɪ/", "e": "👋", "s": "Goodbye, Miss White!", "sc": "再见，怀特老师！"},
+        {"w": "name", "c": "名字", "p": "/neɪm/", "e": "🏷️", "s": "My name is Amy.", "sc": "我的名字叫艾米。"},
+        {"w": "morning", "c": "早晨", "p": "/ˈmɔːnɪŋ/", "e": "🌅", "s": "Good morning, Mum!", "sc": "早上好，妈妈！"},
+        {"w": "afternoon", "c": "下午", "p": "/ˌɑːftəˈnuːn/", "e": "🌇", "s": "Good afternoon, Mr Jones!", "sc": "下午好，琼斯先生！"},
+        {"w": "friend", "c": "朋友", "p": "/frend/", "e": "🧒", "s": "She is my friend.", "sc": "她是我的朋友。"},
+        {"w": "nice", "c": "令人愉快的", "p": "/naɪs/", "e": "😊", "s": "Nice to meet you!", "sc": "见到你很高兴！"},
+        {"w": "class", "c": "班级；课", "p": "/klɑːs/", "e": "🏫", "s": "Welcome to our class!", "sc": "欢迎来到我们班！"},
+        {"w": "welcome", "c": "欢迎", "p": "/ˈwelkəm/", "e": "🎉", "s": "Welcome to my home!", "sc": "欢迎来我家！"}
+      ],
+      "g": ["g_be", "g_pron"],
+      "pat": [
+        {"e": "Hello! I'm Mike.", "c": "你好！我是迈克。"},
+        {"e": "What's your name? — My name is Sarah.", "c": "你叫什么名字？——我叫萨拉。"},
+        {"e": "Nice to meet you! — Nice to meet you, too.", "c": "见到你很高兴！——见到你我也很高兴。"}
+      ],
+      "d": {
+        "t": "Let's talk 打招呼",
+        "lines": [
+          {"s": "A", "e": "Hello! I'm Mike. What's your name?", "c": "你好！我是迈克。你叫什么名字？"},
+          {"s": "B", "e": "Hi! My name is Sarah.", "c": "嗨！我叫萨拉。"},
+          {"s": "A", "e": "Nice to meet you, Sarah!", "c": "见到你很高兴，萨拉！"},
+          {"s": "B", "e": "Nice to meet you, too.", "c": "见到你我也很高兴。"},
+          {"s": "A", "e": "Welcome to our class!", "c": "欢迎来到我们班！"},
+          {"s": "B", "e": "Thank you! Goodbye, Mike.", "c": "谢谢你！再见，迈克。"}
+        ]
+      }
+    },
+    {
+      "id": "g3a_m2",
+      "t": "My Family",
+      "tc": "我的家人",
+      "e": "👨‍👩‍👧",
+      "words": [
+        {"w": "father", "c": "爸爸", "p": "/ˈfɑːðə/", "e": "👨", "s": "This is my father.", "sc": "这是我的爸爸。"},
+        {"w": "mother", "c": "妈妈", "p": "/ˈmʌðə/", "e": "👩", "s": "My mother is a teacher.", "sc": "我妈妈是一名老师。"},
+        {"w": "brother", "c": "哥哥；弟弟", "p": "/ˈbrʌðə/", "e": "👦", "s": "I have one brother.", "sc": "我有一个兄弟。"},
+        {"w": "sister", "c": "姐姐；妹妹", "p": "/ˈsɪstə/", "e": "👧", "s": "My sister is five.", "sc": "我妹妹五岁了。"},
+        {"w": "grandfather", "c": "爷爷；外公", "p": "/ˈɡrænfɑːðə/", "e": "👴", "s": "My grandfather likes tea.", "sc": "我爷爷喜欢喝茶。"},
+        {"w": "grandmother", "c": "奶奶；外婆", "p": "/ˈɡrænmʌðə/", "e": "👵", "s": "My grandmother is kind.", "sc": "我奶奶很和善。"},
+        {"w": "family", "c": "家庭", "p": "/ˈfæməli/", "e": "👨‍👩‍👧‍👦", "s": "I love my family.", "sc": "我爱我的家人。"},
+        {"w": "baby", "c": "婴儿", "p": "/ˈbeɪbi/", "e": "👶", "s": "The baby is sleeping.", "sc": "宝宝在睡觉。"},
+        {"w": "aunt", "c": "姑姑；姨妈", "p": "/ɑːnt/", "e": "🧕", "s": "My aunt is a nurse.", "sc": "我姑姑是一名护士。"},
+        {"w": "uncle", "c": "叔叔；舅舅", "p": "/ˈʌŋkl/", "e": "🧑", "s": "My uncle has a car.", "sc": "我叔叔有一辆汽车。"}
+      ],
+      "g": ["g_pron", "g_be"],
+      "pat": [
+        {"e": "This is my mother.", "c": "这是我的妈妈。"},
+        {"e": "Who's she? — She's my sister.", "c": "她是谁？——她是我妹妹。"},
+        {"e": "Is this your brother? — Yes, he is.", "c": "这是你哥哥吗？——是的。"}
+      ],
+      "d": {
+        "t": "Let's talk 我的全家福",
+        "lines": [
+          {"s": "A", "e": "Look! This is my family photo.", "c": "看！这是我的全家福。"},
+          {"s": "B", "e": "Who's she?", "c": "她是谁？"},
+          {"s": "A", "e": "She's my mother. She's a teacher.", "c": "她是我妈妈。她是一名老师。"},
+          {"s": "B", "e": "Who's he?", "c": "他是谁？"},
+          {"s": "A", "e": "He's my father. And this is my baby sister.", "c": "他是我爸爸。这是我的小妹妹。"},
+          {"s": "B", "e": "What a happy family!", "c": "多么幸福的一家人啊！"}
+        ]
+      }
+    },
+    {
+      "id": "g3a_m3",
+      "t": "Animal Friends",
+      "tc": "我们的动物朋友",
+      "e": "🐼",
+      "words": [
+        {"w": "cat", "c": "猫", "p": "/kæt/", "e": "🐱", "s": "The cat is cute.", "sc": "这只猫很可爱。"},
+        {"w": "dog", "c": "狗", "p": "/dɒɡ/", "e": "🐶", "s": "My dog can run fast.", "sc": "我的狗跑得很快。"},
+        {"w": "bird", "c": "鸟", "p": "/bɜːd/", "e": "🐦", "s": "A bird is in the tree.", "sc": "一只鸟在树上。"},
+        {"w": "fish", "c": "鱼", "p": "/fɪʃ/", "e": "🐟", "s": "The fish can swim.", "sc": "鱼会游泳。"},
+        {"w": "rabbit", "c": "兔子", "p": "/ˈræbɪt/", "e": "🐰", "s": "The rabbit has long ears.", "sc": "兔子有长耳朵。"},
+        {"w": "panda", "c": "熊猫", "p": "/ˈpændə/", "e": "🐼", "s": "I like pandas.", "sc": "我喜欢熊猫。"},
+        {"w": "monkey", "c": "猴子", "p": "/ˈmʌŋki/", "e": "🐵", "s": "The monkey is funny.", "sc": "这只猴子很好玩。"},
+        {"w": "tiger", "c": "老虎", "p": "/ˈtaɪɡə/", "e": "🐯", "s": "The tiger is big and strong.", "sc": "老虎又大又壮。"},
+        {"w": "elephant", "c": "大象", "p": "/ˈelɪfənt/", "e": "🐘", "s": "The elephant has a long nose.", "sc": "大象有长长的鼻子。"},
+        {"w": "giraffe", "c": "长颈鹿", "p": "/dʒəˈrɑːf/", "e": "🦒", "s": "The giraffe is very tall.", "sc": "长颈鹿非常高。"}
+      ],
+      "g": ["g_a_an", "g_pron"],
+      "pat": [
+        {"e": "What's this? — It's a panda.", "c": "这是什么？——这是一只熊猫。"},
+        {"e": "It has long legs.", "c": "它有长长的腿。"},
+        {"e": "The giraffe is tall. The rabbit is small.", "c": "长颈鹿很高，兔子很小。"}
+      ],
+      "d": {
+        "t": "Let's talk 在动物园",
+        "lines": [
+          {"s": "A", "e": "What's this?", "c": "这是什么？"},
+          {"s": "B", "e": "It's a panda. It's black and white.", "c": "这是一只熊猫。它是黑白相间的。"},
+          {"s": "A", "e": "Look at that giraffe!", "c": "看那只长颈鹿！"},
+          {"s": "B", "e": "Wow! It's so tall.", "c": "哇！它好高啊。"},
+          {"s": "A", "e": "I like monkeys. They're funny.", "c": "我喜欢猴子。它们很好玩。"},
+          {"s": "B", "e": "Me too! Let's go and see the elephants.", "c": "我也是！我们去看大象吧。"}
+        ]
+      }
+    },
+    {
+      "id": "g3a_m4",
+      "t": "Plants Around Us",
+      "tc": "身边的植物与水果",
+      "e": "🌱",
+      "words": [
+        {"w": "tree", "c": "树", "p": "/triː/", "e": "🌳", "s": "The tree is tall.", "sc": "这棵树很高。"},
+        {"w": "flower", "c": "花", "p": "/ˈflaʊə/", "e": "🌸", "s": "The flower is red.", "sc": "这朵花是红色的。"},
+        {"w": "grass", "c": "草", "p": "/ɡrɑːs/", "e": "🌿", "s": "The grass is green.", "sc": "草是绿色的。"},
+        {"w": "leaf", "c": "叶子", "p": "/liːf/", "e": "🍃", "s": "A green leaf is on the water.", "sc": "一片绿叶在水面上。"},
+        {"w": "plant", "c": "植物；种植", "p": "/plɑːnt/", "e": "🪴", "s": "Let's plant a tree.", "sc": "我们来种一棵树吧。"},
+        {"w": "apple", "c": "苹果", "p": "/ˈæpl/", "e": "🍎", "s": "I like apples.", "sc": "我喜欢苹果。"},
+        {"w": "banana", "c": "香蕉", "p": "/bəˈnɑːnə/", "e": "🍌", "s": "The banana is yellow.", "sc": "香蕉是黄色的。"},
+        {"w": "orange", "c": "橙子", "p": "/ˈɒrɪndʒ/", "e": "🍊", "s": "Have an orange, please.", "sc": "请吃一个橙子。"},
+        {"w": "grape", "c": "葡萄", "p": "/ɡreɪp/", "e": "🍇", "s": "These grapes are sweet.", "sc": "这些葡萄很甜。"},
+        {"w": "sun", "c": "太阳", "p": "/sʌn/", "e": "☀️", "s": "The sun is big and bright.", "sc": "太阳又大又亮。"}
+      ],
+      "g": ["g_plural", "g_a_an"],
+      "pat": [
+        {"e": "I like apples.", "c": "我喜欢苹果。"},
+        {"e": "Do you like bananas? — Yes, I do.", "c": "你喜欢香蕉吗？——是的，我喜欢。"},
+        {"e": "Let's pick some apples!", "c": "我们去摘些苹果吧！"}
+      ],
+      "d": {
+        "t": "Let's talk 在果园里",
+        "lines": [
+          {"s": "A", "e": "Look at the apple tree!", "c": "看那棵苹果树！"},
+          {"s": "B", "e": "Wow, so many apples!", "c": "哇，好多苹果！"},
+          {"s": "A", "e": "Do you like apples?", "c": "你喜欢苹果吗？"},
+          {"s": "B", "e": "Yes, I do. They're sweet.", "c": "是的，我喜欢。它们很甜。"},
+          {"s": "A", "e": "What about grapes?", "c": "葡萄呢？"},
+          {"s": "B", "e": "No, I don't. I like oranges.", "c": "不，我不喜欢。我喜欢橙子。"}
+        ]
+      }
+    },
+    {
+      "id": "g3a_m5",
+      "t": "The Colourful World",
+      "tc": "五彩缤纷的世界",
+      "e": "🌈",
+      "words": [
+        {"w": "red", "c": "红色（的）", "p": "/red/", "e": "🔴", "s": "The apple is red.", "sc": "这个苹果是红色的。"},
+        {"w": "yellow", "c": "黄色（的）", "p": "/ˈjeləʊ/", "e": "🟡", "s": "I see a yellow flower.", "sc": "我看见一朵黄花。"},
+        {"w": "blue", "c": "蓝色（的）", "p": "/bluː/", "e": "🔵", "s": "The sky is blue.", "sc": "天空是蓝色的。"},
+        {"w": "green", "c": "绿色（的）", "p": "/ɡriːn/", "e": "🟢", "s": "The grass is green.", "sc": "草是绿色的。"},
+        {"w": "black", "c": "黑色（的）", "p": "/blæk/", "e": "⚫", "s": "My cat is black.", "sc": "我的猫是黑色的。"},
+        {"w": "white", "c": "白色（的）", "p": "/waɪt/", "e": "⚪", "s": "The rabbit is white.", "sc": "这只兔子是白色的。"},
+        {"w": "orange", "c": "橙色（的）", "p": "/ˈɒrɪndʒ/", "e": "🟠", "s": "The orange is orange.", "sc": "橙子是橙色的。"},
+        {"w": "pink", "c": "粉色（的）", "p": "/pɪŋk/", "e": "🌸", "s": "She likes pink.", "sc": "她喜欢粉色。"},
+        {"w": "brown", "c": "棕色（的）", "p": "/braʊn/", "e": "🟤", "s": "The bear is brown.", "sc": "这只熊是棕色的。"},
+        {"w": "colour", "c": "颜色", "p": "/ˈkʌlə/", "e": "🎨", "s": "What colour is it?", "sc": "它是什么颜色的？"}
+      ],
+      "g": ["g_colour", "g_be"],
+      "pat": [
+        {"e": "What colour is it? — It's red.", "c": "它是什么颜色？——是红色的。"},
+        {"e": "I see blue and yellow.", "c": "我看见蓝色和黄色。"},
+        {"e": "I like pink.", "c": "我喜欢粉色。"}
+      ],
+      "d": {
+        "t": "Let's talk 气球是什么颜色",
+        "lines": [
+          {"s": "A", "e": "What's this?", "c": "这是什么？"},
+          {"s": "B", "e": "It's a balloon.", "c": "这是一个气球。"},
+          {"s": "A", "e": "What colour is it?", "c": "它是什么颜色的？"},
+          {"s": "B", "e": "It's red.", "c": "它是红色的。"},
+          {"s": "A", "e": "I like red. What colour do you like?", "c": "我喜欢红色。你喜欢什么颜色？"},
+          {"s": "B", "e": "I like blue and yellow.", "c": "我喜欢蓝色和黄色。"}
+        ]
+      }
+    },
+    {
+      "id": "g3a_m6",
+      "t": "Useful Numbers",
+      "tc": "有用的数字（1-10）",
+      "e": "🔢",
+      "words": [
+        {"w": "one", "c": "一", "p": "/wʌn/", "e": "1️⃣", "s": "I have one pen.", "sc": "我有一支钢笔。"},
+        {"w": "two", "c": "二", "p": "/tuː/", "e": "2️⃣", "s": "She has two cats.", "sc": "她有两只猫。"},
+        {"w": "three", "c": "三", "p": "/θriː/", "e": "3️⃣", "s": "There are three books.", "sc": "有三本书。"},
+        {"w": "four", "c": "四", "p": "/fɔː/", "e": "4️⃣", "s": "Four birds are in the tree.", "sc": "四只鸟在树上。"},
+        {"w": "five", "c": "五", "p": "/faɪv/", "e": "5️⃣", "s": "I see five kites.", "sc": "我看见五只风筝。"},
+        {"w": "six", "c": "六", "p": "/sɪks/", "e": "6️⃣", "s": "Six eggs, please.", "sc": "请给我六个鸡蛋。"},
+        {"w": "seven", "c": "七", "p": "/ˈsevn/", "e": "7️⃣", "s": "There are seven days in a week.", "sc": "一周有七天。"},
+        {"w": "eight", "c": "八", "p": "/eɪt/", "e": "8️⃣", "s": "My brother is eight.", "sc": "我弟弟八岁了。"},
+        {"w": "nine", "c": "九", "p": "/naɪn/", "e": "9️⃣", "s": "Nine pencils are on the desk.", "sc": "九支铅笔在桌子上。"},
+        {"w": "ten", "c": "十", "p": "/ten/", "e": "🔟", "s": "Count from one to ten.", "sc": "从一数到十。"}
+      ],
+      "g": ["g_number", "g_plural"],
+      "pat": [
+        {"e": "How many books? — Five.", "c": "多少本书？——五本。"},
+        {"e": "How old are you? — I'm nine.", "c": "你几岁了？——我九岁。"},
+        {"e": "Happy birthday!", "c": "生日快乐！"}
+      ],
+      "d": {
+        "t": "Let's talk 数一数",
+        "lines": [
+          {"s": "A", "e": "How many pencils do you have?", "c": "你有多少支铅笔？"},
+          {"s": "B", "e": "One, two, three… three pencils.", "c": "一、二、三……三支铅笔。"},
+          {"s": "A", "e": "Good! How old are you?", "c": "很好！你几岁了？"},
+          {"s": "B", "e": "I'm nine years old.", "c": "我九岁了。"},
+          {"s": "A", "e": "Happy birthday, Sarah!", "c": "生日快乐，萨拉！"},
+          {"s": "B", "e": "Thank you!", "c": "谢谢你！"}
+        ]
+      }
+    }
+  ]
+}
