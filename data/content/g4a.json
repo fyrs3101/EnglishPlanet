@@ -1,0 +1,217 @@
+{
+  "grade": "四年级 上学期",
+  "grade_short": "四上",
+  "modules": [
+    {
+      "id": "g4a_m1",
+      "t": "My Classroom",
+      "tc": "我的教室",
+      "e": "🏫",
+      "words": [
+        {"w": "classroom", "c": "教室", "p": "/ˈklɑːsruːm/", "e": "🏫", "s": "Our classroom is big.", "sc": "我们的教室很大。"},
+        {"w": "window", "c": "窗户", "p": "/ˈwɪndəʊ/", "e": "🪟", "s": "Open the window, please.", "sc": "请打开窗户。"},
+        {"w": "door", "c": "门", "p": "/dɔː/", "e": "🚪", "s": "Close the door.", "sc": "关上门。"},
+        {"w": "blackboard", "c": "黑板", "p": "/ˈblækbɔːd/", "e": "⬛", "s": "Clean the blackboard.", "sc": "擦黑板。"},
+        {"w": "light", "c": "电灯", "p": "/laɪt/", "e": "💡", "s": "Turn on the light.", "sc": "打开灯。"},
+        {"w": "picture", "c": "图画", "p": "/ˈpɪktʃə/", "e": "🖼️", "s": "There is a picture on the wall.", "sc": "墙上有一幅画。"},
+        {"w": "computer", "c": "电脑", "p": "/kəmˈpjuːtə/", "e": "💻", "s": "There is a computer on the desk.", "sc": "桌上有一台电脑。"},
+        {"w": "fan", "c": "风扇", "p": "/fæn/", "e": "🌀", "s": "The fan is near the window.", "sc": "风扇在窗户旁边。"},
+        {"w": "wall", "c": "墙壁", "p": "/wɔːl/", "e": "🧱", "s": "The wall is white.", "sc": "墙壁是白色的。"},
+        {"w": "floor", "c": "地板", "p": "/flɔː/", "e": "🟫", "s": "The floor is clean.", "sc": "地板很干净。"}
+      ],
+      "g": ["g_there", "g_where"],
+      "pat": [
+        {"e": "What's in the classroom?", "c": "教室里有什么？"},
+        {"e": "There is a blackboard and a computer.", "c": "有一块黑板和一台电脑。"},
+        {"e": "There are many pictures on the wall.", "c": "墙上有许多图画。"}
+      ],
+      "d": {
+        "t": "Let's talk 我们的新教室",
+        "lines": [
+          {"s": "A", "e": "Look! This is our new classroom.", "c": "看！这是我们的新教室。"},
+          {"s": "B", "e": "Wow! It's big and clean.", "c": "哇！它又大又干净。"},
+          {"s": "A", "e": "There is a computer on the teacher's desk.", "c": "讲台上有一台电脑。"},
+          {"s": "B", "e": "And there are many pictures on the wall.", "c": "墙上还有许多图画。"},
+          {"s": "A", "e": "Let's clean the blackboard.", "c": "我们来擦黑板吧。"},
+          {"s": "B", "e": "OK! I like our classroom.", "c": "好！我喜欢我们的教室。"}
+        ]
+      }
+    },
+    {
+      "id": "g4a_m2",
+      "t": "My Schoolbag",
+      "tc": "我的书包",
+      "e": "🎒",
+      "words": [
+        {"w": "schoolbag", "c": "书包", "p": "/ˈskuːlbæɡ/", "e": "🎒", "s": "My schoolbag is heavy.", "sc": "我的书包很重。"},
+        {"w": "book", "c": "书", "p": "/bʊk/", "e": "📘", "s": "I have three books.", "sc": "我有三本书。"},
+        {"w": "notebook", "c": "笔记本", "p": "/ˈnəʊtbʊk/", "e": "📓", "s": "Is this your notebook?", "sc": "这是你的笔记本吗？"},
+        {"w": "pencil", "c": "铅笔", "p": "/ˈpensl/", "e": "✏️", "s": "Where is my pencil?", "sc": "我的铅笔在哪里？"},
+        {"w": "pen", "c": "钢笔", "p": "/pen/", "e": "🖊️", "s": "This pen is new.", "sc": "这支钢笔是新的。"},
+        {"w": "ruler", "c": "尺子", "p": "/ˈruːlə/", "e": "📏", "s": "I need a ruler.", "sc": "我需要一把尺子。"},
+        {"w": "eraser", "c": "橡皮", "p": "/ɪˈreɪzə/", "e": "🧽", "s": "Can I use your eraser?", "sc": "我可以用你的橡皮吗？"},
+        {"w": "crayon", "c": "蜡笔", "p": "/ˈkreɪən/", "e": "🖍️", "s": "I have ten crayons.", "sc": "我有十支蜡笔。"},
+        {"w": "candy", "c": "糖果", "p": "/ˈkændi/", "e": "🍬", "s": "I have a candy.", "sc": "我有一颗糖。"},
+        {"w": "key", "c": "钥匙", "p": "/kiː/", "e": "🔑", "s": "Whose key is this?", "sc": "这是谁的钥匙？"}
+      ],
+      "g": ["g_where", "g_plural"],
+      "pat": [
+        {"e": "What's in your schoolbag?", "c": "你的书包里有什么？"},
+        {"e": "I have two books and a pencil box.", "c": "我有两本书和一个铅笔盒。"},
+        {"e": "Is this your notebook? — No, it isn't.", "c": "这是你的笔记本吗？——不，不是。"}
+      ],
+      "d": {
+        "t": "Let's talk 书包里有什么",
+        "lines": [
+          {"s": "A", "e": "What's in your schoolbag?", "c": "你的书包里有什么？"},
+          {"s": "B", "e": "I have two books, a pencil box and a ruler.", "c": "我有两本书、一个铅笔盒和一把尺子。"},
+          {"s": "A", "e": "Is this your notebook?", "c": "这是你的笔记本吗？"},
+          {"s": "B", "e": "No, it isn't. It's Amy's.", "c": "不，不是。是艾米的。"},
+          {"s": "A", "e": "Oh, sorry. And this key?", "c": "哦，抱歉。那这把钥匙呢？"},
+          {"s": "B", "e": "It's mine. Thank you!", "c": "是我的。谢谢你！"}
+        ]
+      }
+    },
+    {
+      "id": "g4a_m3",
+      "t": "My Friends",
+      "tc": "我的朋友",
+      "e": "🧑‍🤝‍🧑",
+      "words": [
+        {"w": "tall", "c": "高的", "p": "/tɔːl/", "e": "📏", "s": "He is tall.", "sc": "他很高。"},
+        {"w": "short", "c": "矮的；短的", "p": "/ʃɔːt/", "e": "📐", "s": "She is short but strong.", "sc": "她个子矮但很强壮。"},
+        {"w": "thin", "c": "瘦的", "p": "/θɪn/", "e": "🧍", "s": "The boy is thin.", "sc": "这个男孩很瘦。"},
+        {"w": "strong", "c": "强壮的", "p": "/strɒŋ/", "e": "💪", "s": "My brother is strong.", "sc": "我哥哥很强壮。"},
+        {"w": "quiet", "c": "安静的", "p": "/ˈkwaɪət/", "e": "🤫", "s": "He is quiet in class.", "sc": "他在课上很安静。"},
+        {"w": "friendly", "c": "友好的", "p": "/ˈfrendli/", "e": "😊", "s": "She is friendly to everyone.", "sc": "她对每个人都很友好。"},
+        {"w": "hair", "c": "头发", "p": "/heə/", "e": "💇", "s": "She has long hair.", "sc": "她有长头发。"},
+        {"w": "glasses", "c": "眼镜", "p": "/ˈɡlɑːsɪz/", "e": "👓", "s": "He wears glasses.", "sc": "他戴眼镜。"},
+        {"w": "funny", "c": "有趣的", "p": "/ˈfʌni/", "e": "😂", "s": "My friend is funny.", "sc": "我的朋友很有趣。"},
+        {"w": "kind", "c": "善良的", "p": "/kaɪnd/", "e": "💗", "s": "Our teacher is kind.", "sc": "我们的老师很善良。"}
+      ],
+      "g": ["g_have", "g_be"],
+      "pat": [
+        {"e": "He is tall and strong.", "c": "他又高又壮。"},
+        {"e": "She has long hair and glasses.", "c": "她有长头发，戴眼镜。"},
+        {"e": "Who's your best friend?", "c": "谁是你最好的朋友？"}
+      ],
+      "d": {
+        "t": "Let's talk 我最好的朋友",
+        "lines": [
+          {"s": "A", "e": "Who's your best friend?", "c": "谁是你最好的朋友？"},
+          {"s": "B", "e": "Mike. He's tall and strong.", "c": "迈克。他又高又壮。"},
+          {"s": "A", "e": "What does he like?", "c": "他喜欢什么？"},
+          {"s": "B", "e": "He likes football. He's very friendly.", "c": "他喜欢足球。他非常友好。"},
+          {"s": "A", "e": "Is he quiet?", "c": "他安静吗？"},
+          {"s": "B", "e": "No, he's funny. He makes us laugh.", "c": "不，他很有趣。他把我们逗笑。"}
+        ]
+      }
+    },
+    {
+      "id": "g4a_m4",
+      "t": "My Home",
+      "tc": "我的家",
+      "e": "🏠",
+      "words": [
+        {"w": "bedroom", "c": "卧室", "p": "/ˈbedruːm/", "e": "🛏️", "s": "My bedroom is small but nice.", "sc": "我的卧室小但很好。"},
+        {"w": "living room", "c": "客厅", "p": "/ˈlɪvɪŋ ruːm/", "e": "🛋️", "s": "We watch TV in the living room.", "sc": "我们在客厅看电视。"},
+        {"w": "kitchen", "c": "厨房", "p": "/ˈkɪtʃɪn/", "e": "🍳", "s": "Mum is in the kitchen.", "sc": "妈妈在厨房里。"},
+        {"w": "bathroom", "c": "浴室", "p": "/ˈbɑːθruːm/", "e": "🛁", "s": "The bathroom is next to my bedroom.", "sc": "浴室在我卧室旁边。"},
+        {"w": "study", "c": "书房", "p": "/ˈstʌdi/", "e": "📚", "s": "Dad is reading in the study.", "sc": "爸爸在书房看书。"},
+        {"w": "bed", "c": "床", "p": "/bed/", "e": "🛏️", "s": "My cat sleeps on my bed.", "sc": "我的猫睡在我床上。"},
+        {"w": "sofa", "c": "沙发", "p": "/ˈsəʊfə/", "e": "🛋️", "s": "The sofa is soft.", "sc": "沙发很软。"},
+        {"w": "table", "c": "桌子", "p": "/ˈteɪbl/", "e": "🪑", "s": "The keys are on the table.", "sc": "钥匙在桌子上。"},
+        {"w": "fridge", "c": "冰箱", "p": "/frɪdʒ/", "e": "🧊", "s": "The milk is in the fridge.", "sc": "牛奶在冰箱里。"},
+        {"w": "phone", "c": "电话", "p": "/fəʊn/", "e": "📱", "s": "My phone is on the sofa.", "sc": "我的手机在沙发上。"}
+      ],
+      "g": ["g_where", "g_there"],
+      "pat": [
+        {"e": "Where is the cat? — It's in the living room.", "c": "猫在哪里？——在客厅里。"},
+        {"e": "Is she in the kitchen? — Yes, she is.", "c": "她在厨房吗？——是的。"},
+        {"e": "There are three bedrooms in my home.", "c": "我家有三个卧室。"}
+      ],
+      "d": {
+        "t": "Let's talk 我的书在哪儿",
+        "lines": [
+          {"s": "A", "e": "Where is my book?", "c": "我的书在哪里？"},
+          {"s": "B", "e": "Is it in the study?", "c": "在书房里吗？"},
+          {"s": "A", "e": "No, it isn't.", "c": "不，不在。"},
+          {"s": "B", "e": "Look! It's on the sofa, under the cat!", "c": "看！它在沙发上，被猫压着呢！"},
+          {"s": "A", "e": "Ha ha! Silly cat!", "c": "哈哈！傻猫！"},
+          {"s": "B", "e": "Now put it in your schoolbag.", "c": "现在把它放进书包里吧。"}
+        ]
+      }
+    },
+    {
+      "id": "g4a_m5",
+      "t": "Dinner's Ready",
+      "tc": "晚餐准备好了",
+      "e": "🍜",
+      "words": [
+        {"w": "beef", "c": "牛肉", "p": "/biːf/", "e": "🥩", "s": "I'd like some beef.", "sc": "我想要些牛肉。"},
+        {"w": "chicken", "c": "鸡肉", "p": "/ˈtʃɪkɪn/", "e": "🍗", "s": "The chicken is yummy.", "sc": "鸡肉很好吃。"},
+        {"w": "noodles", "c": "面条", "p": "/ˈnuːdlz/", "e": "🍜", "s": "I like noodles.", "sc": "我喜欢面条。"},
+        {"w": "soup", "c": "汤", "p": "/suːp/", "e": "🥣", "s": "The soup is hot.", "sc": "汤很烫。"},
+        {"w": "vegetables", "c": "蔬菜", "p": "/ˈvedʒtəblz/", "e": "🥦", "s": "Eat more vegetables.", "sc": "多吃蔬菜。"},
+        {"w": "rice", "c": "米饭", "p": "/raɪs/", "e": "🍚", "s": "Would you like some rice?", "sc": "你想要些米饭吗？"},
+        {"w": "chopsticks", "c": "筷子", "p": "/ˈtʃɒpstɪks/", "e": "🥢", "s": "I can use chopsticks.", "sc": "我会用筷子。"},
+        {"w": "bowl", "c": "碗", "p": "/bəʊl/", "e": "🥣", "s": "Pass me a bowl, please.", "sc": "请递给我一个碗。"},
+        {"w": "fork", "c": "叉子", "p": "/fɔːk/", "e": "🍴", "s": "Use a fork and a knife.", "sc": "用叉子和刀。"},
+        {"w": "knife", "c": "刀", "p": "/naɪf/", "e": "🔪", "s": "The knife is sharp.", "sc": "这把刀很锋利。"},
+        {"w": "spoon", "c": "勺子", "p": "/spuːn/", "e": "🥄", "s": "I need a spoon for the soup.", "sc": "我需要一把勺子喝汤。"}
+      ],
+      "g": ["g_would", "g_some"],
+      "pat": [
+        {"e": "What would you like? — I'd like some noodles.", "c": "你想要什么？——我想要些面条。"},
+        {"e": "Dinner is ready. Help yourself!", "c": "晚饭好了，请随便吃！"},
+        {"e": "Would you like some soup? — Yes, please.", "c": "你想喝点汤吗？——好的，谢谢。"}
+      ],
+      "d": {
+        "t": "Let's talk 晚饭时间",
+        "lines": [
+          {"s": "A", "e": "Dinner is ready!", "c": "晚饭准备好了！"},
+          {"s": "B", "e": "Great! I'm hungry. What would you like?", "c": "太好了！我饿了。你想吃什么？"},
+          {"s": "A", "e": "I'd like some noodles and soup.", "c": "我想要些面条和汤。"},
+          {"s": "B", "e": "Here you are. Use chopsticks.", "c": "给你。用筷子吧。"},
+          {"s": "A", "e": "Thank you. Would you like some beef?", "c": "谢谢。你想要些牛肉吗？"},
+          {"s": "B", "e": "Yes, please. It smells good!", "c": "好的，谢谢。闻起来真香！"}
+        ]
+      }
+    },
+    {
+      "id": "g4a_m6",
+      "t": "Meet My Family",
+      "tc": "家人的职业",
+      "e": "👨‍🌾",
+      "words": [
+        {"w": "parents", "c": "父母", "p": "/ˈpeərənts/", "e": "👫", "s": "My parents are teachers.", "sc": "我父母都是老师。"},
+        {"w": "uncle", "c": "叔叔；舅舅", "p": "/ˈʌŋkl/", "e": "🧑", "s": "My uncle is a driver.", "sc": "我叔叔是一名司机。"},
+        {"w": "aunt", "c": "姑姑；姨妈", "p": "/ɑːnt/", "e": "🧕", "s": "My aunt is a nurse.", "sc": "我姑姑是一名护士。"},
+        {"w": "cousin", "c": "堂（表）兄弟姐妹", "p": "/ˈkʌzn/", "e": "🧒", "s": "My cousin is nine.", "sc": "我表弟九岁。"},
+        {"w": "doctor", "c": "医生", "p": "/ˈdɒktə/", "e": "👨‍⚕️", "s": "The doctor helps sick people.", "sc": "医生帮助生病的人。"},
+        {"w": "nurse", "c": "护士", "p": "/nɜːs/", "e": "👩‍⚕️", "s": "The nurse is kind.", "sc": "这位护士很和善。"},
+        {"w": "driver", "c": "司机", "p": "/ˈdraɪvə/", "e": "🚌", "s": "My father is a bus driver.", "sc": "我爸爸是公交车司机。"},
+        {"w": "farmer", "c": "农民", "p": "/ˈfɑːmə/", "e": "👨‍🌾", "s": "The farmer works on the farm.", "sc": "农民在农场工作。"},
+        {"w": "cook", "c": "厨师", "p": "/kʊk/", "e": "👨‍🍳", "s": "The cook makes nice food.", "sc": "厨师做出好吃的食物。"},
+        {"w": "job", "c": "工作；职业", "p": "/dʒɒb/", "e": "💼", "s": "What's your job?", "sc": "你的工作是什么？"}
+      ],
+      "g": ["g_poss", "g_be"],
+      "pat": [
+        {"e": "What's your father's job? — He's a doctor.", "c": "你爸爸的工作是什么？——他是一名医生。"},
+        {"e": "My mother is a nurse.", "c": "我妈妈是一名护士。"},
+        {"e": "What about your aunt?", "c": "你姑姑呢？"}
+      ],
+      "d": {
+        "t": "Let's talk 家人的工作",
+        "lines": [
+          {"s": "A", "e": "What's your mother's job?", "c": "你妈妈的工作是什么？"},
+          {"s": "B", "e": "She's a nurse. She works in a hospital.", "c": "她是护士。她在医院工作。"},
+          {"s": "A", "e": "And your father?", "c": "那你爸爸呢？"},
+          {"s": "B", "e": "He's a driver. He drives a bus.", "c": "他是司机。他开公交车。"},
+          {"s": "A", "e": "Cool! My parents are teachers.", "c": "真酷！我父母是老师。"},
+          {"s": "B", "e": "That's a nice job, too!", "c": "那也是很好的工作！"}
+        ]
+      }
+    }
+  ]
+}
