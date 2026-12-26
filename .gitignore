@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+
+# 构建产物：发音音频数量大，用 tools/gen_audio.py 重新生成
+assets/audio/*.mp3
+
+# 二进制资源（吉祥物 / 图标）按需本地放置
+# assets/img/
+
+# 学习进度（本地数据）
+data/progress.json
+数据/
