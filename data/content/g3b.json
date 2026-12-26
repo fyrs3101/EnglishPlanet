@@ -1,0 +1,218 @@
+{
+  "grade": "三年级 下学期",
+  "grade_short": "三下",
+  "modules": [
+    {
+      "id": "g3b_m1",
+      "t": "Meeting New People",
+      "tc": "认识新朋友",
+      "e": "🧑‍🤝‍🧑",
+      "words": [
+        {"w": "boy", "c": "男孩", "p": "/bɔɪ/", "e": "👦", "s": "He is a tall boy.", "sc": "他是个高个子男孩。"},
+        {"w": "girl", "c": "女孩", "p": "/ɡɜːl/", "e": "👧", "s": "The girl is my friend.", "sc": "这个女孩是我的朋友。"},
+        {"w": "teacher", "c": "老师", "p": "/ˈtiːtʃə/", "e": "🧑‍🏫", "s": "Miss White is my teacher.", "sc": "怀特老师是我的老师。"},
+        {"w": "student", "c": "学生", "p": "/ˈstjuːdnt/", "e": "🎒", "s": "I am a student.", "sc": "我是一名学生。"},
+        {"w": "new", "c": "新的", "p": "/njuː/", "e": "✨", "s": "This is my new bag.", "sc": "这是我的新书包。"},
+        {"w": "China", "c": "中国", "p": "/ˈtʃaɪnə/", "e": "🇨🇳", "s": "I'm from China.", "sc": "我来自中国。"},
+        {"w": "the UK", "c": "英国", "p": "/ðə ˌjuː ˈkeɪ/", "e": "🇬🇧", "s": "She's from the UK.", "sc": "她来自英国。"},
+        {"w": "the USA", "c": "美国", "p": "/ðə ˌjuː es ˈeɪ/", "e": "🇺🇸", "s": "He's from the USA.", "sc": "他来自美国。"},
+        {"w": "Canada", "c": "加拿大", "p": "/ˈkænədə/", "e": "🇨🇦", "s": "They're from Canada.", "sc": "他们来自加拿大。"},
+        {"w": "he", "c": "他", "p": "/hiː/", "e": "👦", "s": "He is my brother.", "sc": "他是我哥哥。"},
+        {"w": "she", "c": "她", "p": "/ʃiː/", "e": "👧", "s": "She is a teacher.", "sc": "她是一名老师。"},
+        {"w": "school", "c": "学校", "p": "/skuːl/", "e": "🏫", "s": "Welcome to our school!", "sc": "欢迎来到我们学校！"}
+      ],
+      "g": ["g_pron", "g_be"],
+      "pat": [
+        {"e": "This is my new friend, Amy.", "c": "这是我的新朋友艾米。"},
+        {"e": "Where are you from? — I'm from China.", "c": "你来自哪里？——我来自中国。"},
+        {"e": "He is a boy. She is a girl.", "c": "他是男孩。她是女孩。"}
+      ],
+      "d": {
+        "t": "Let's talk 欢迎新同学",
+        "lines": [
+          {"s": "A", "e": "Hello! This is my new friend, Amy.", "c": "你好！这是我的新朋友艾米。"},
+          {"s": "B", "e": "Nice to meet you, Amy.", "c": "很高兴见到你，艾米。"},
+          {"s": "C", "e": "Nice to meet you, too. I'm from the UK.", "c": "我也很高兴见到你。我来自英国。"},
+          {"s": "B", "e": "Welcome to our school!", "c": "欢迎来到我们学校！"},
+          {"s": "C", "e": "Thank you. Who's that boy?", "c": "谢谢。那个男孩是谁？"},
+          {"s": "A", "e": "He's Mike. He's from Canada.", "c": "他是迈克。他来自加拿大。"}
+        ]
+      }
+    },
+    {
+      "id": "g3b_m2",
+      "t": "My Body",
+      "tc": "我的身体",
+      "e": "👀",
+      "words": [
+        {"w": "head", "c": "头", "p": "/hed/", "e": "🧠", "s": "Touch your head.", "sc": "摸摸你的头。"},
+        {"w": "face", "c": "脸", "p": "/feɪs/", "e": "😊", "s": "Wash your face.", "sc": "洗洗你的脸。"},
+        {"w": "eye", "c": "眼睛", "p": "/aɪ/", "e": "👁️", "s": "I have two eyes.", "sc": "我有两只眼睛。"},
+        {"w": "ear", "c": "耳朵", "p": "/ɪə/", "e": "👂", "s": "The rabbit has long ears.", "sc": "兔子有长耳朵。"},
+        {"w": "nose", "c": "鼻子", "p": "/nəʊz/", "e": "👃", "s": "Touch your nose.", "sc": "摸摸你的鼻子。"},
+        {"w": "mouth", "c": "嘴", "p": "/maʊθ/", "e": "👄", "s": "Open your mouth.", "sc": "张开你的嘴。"},
+        {"w": "hand", "c": "手", "p": "/hænd/", "e": "✋", "s": "Give me your hand.", "sc": "把你的手给我。"},
+        {"w": "arm", "c": "胳膊", "p": "/ɑːm/", "e": "💪", "s": "My arms are strong.", "sc": "我的胳膊很有力。"},
+        {"w": "leg", "c": "腿", "p": "/leɡ/", "e": "🦵", "s": "The dog has four legs.", "sc": "狗有四条腿。"},
+        {"w": "foot", "c": "脚", "p": "/fʊt/", "e": "🦶", "s": "My foot hurts.", "sc": "我的脚疼。"}
+      ],
+      "g": ["g_plural", "g_have"],
+      "pat": [
+        {"e": "I have two hands and two feet.", "c": "我有两只手和两只脚。"},
+        {"e": "Touch your nose and your ears.", "c": "摸摸你的鼻子和耳朵。"},
+        {"e": "It has a big head.", "c": "它有一个大大的头。"}
+      ],
+      "d": {
+        "t": "Let's talk 我的木偶",
+        "lines": [
+          {"s": "A", "e": "Look at my puppet!", "c": "看我的木偶！"},
+          {"s": "B", "e": "Cool! It has a big head.", "c": "真酷！它有一个大大的头。"},
+          {"s": "A", "e": "Yes, and two long arms.", "c": "是的，还有两条长胳膊。"},
+          {"s": "B", "e": "I like its funny nose.", "c": "我喜欢它好玩的鼻子。"},
+          {"s": "A", "e": "Touch your nose!", "c": "摸摸你的鼻子！"},
+          {"s": "B", "e": "Ha ha! My nose, your nose!", "c": "哈哈！我的鼻子，你的鼻子！"}
+        ]
+      }
+    },
+    {
+      "id": "g3b_m3",
+      "t": "Where Is It?",
+      "tc": "它在哪里（方位介词）",
+      "e": "📦",
+      "words": [
+        {"w": "in", "c": "在……里面", "p": "/ɪn/", "e": "📥", "s": "The pen is in the box.", "sc": "钢笔在盒子里。"},
+        {"w": "on", "c": "在……上面", "p": "/ɒn/", "e": "📤", "s": "The book is on the desk.", "sc": "书在桌子上。"},
+        {"w": "under", "c": "在……下面", "p": "/ˈʌndə/", "e": "⬇️", "s": "The cat is under the chair.", "sc": "猫在椅子下面。"},
+        {"w": "box", "c": "盒子", "p": "/bɒks/", "e": "📦", "s": "Open the box.", "sc": "打开这个盒子。"},
+        {"w": "chair", "c": "椅子", "p": "/tʃeə/", "e": "🪑", "s": "Sit on the chair.", "sc": "坐在椅子上。"},
+        {"w": "desk", "c": "书桌", "p": "/desk/", "e": "🗄️", "s": "My bag is on the desk.", "sc": "我的书包在书桌上。"},
+        {"w": "bed", "c": "床", "p": "/bed/", "e": "🛏️", "s": "The toy is on the bed.", "sc": "玩具在床上。"},
+        {"w": "ball", "c": "球", "p": "/bɔːl/", "e": "⚽", "s": "Where is my ball?", "sc": "我的球在哪里？"},
+        {"w": "cap", "c": "帽子", "p": "/kæp/", "e": "🧢", "s": "Is this your cap?", "sc": "这是你的帽子吗？"},
+        {"w": "toy", "c": "玩具", "p": "/tɔɪ/", "e": "🧸", "s": "I have a new toy.", "sc": "我有一个新玩具。"}
+      ],
+      "g": ["g_where", "g_a_an"],
+      "pat": [
+        {"e": "Where is my ball? — It's under the desk.", "c": "我的球在哪里？——在书桌下面。"},
+        {"e": "Is it in the box? — Yes, it is.", "c": "它在盒子里吗？——是的。"},
+        {"e": "It's on the chair.", "c": "它在椅子上。"}
+      ],
+      "d": {
+        "t": "Let's talk 我的帽子在哪",
+        "lines": [
+          {"s": "A", "e": "Mum, where is my cap?", "c": "妈妈，我的帽子在哪里？"},
+          {"s": "B", "e": "Is it on the bed?", "c": "在床上吗？"},
+          {"s": "A", "e": "No, it isn't.", "c": "不，不在。"},
+          {"s": "B", "e": "Look under the chair.", "c": "看看椅子下面。"},
+          {"s": "A", "e": "Oh! Here it is. It's in the box.", "c": "哦！找到了。它在盒子里。"},
+          {"s": "B", "e": "Put it on your head!", "c": "把它戴在头上吧！"}
+        ]
+      }
+    },
+    {
+      "id": "g3b_m4",
+      "t": "Yummy Food",
+      "tc": "好吃的食物",
+      "e": "🍎",
+      "words": [
+        {"w": "bread", "c": "面包", "p": "/bred/", "e": "🍞", "s": "Have some bread.", "sc": "吃些面包吧。"},
+        {"w": "milk", "c": "牛奶", "p": "/mɪlk/", "e": "🥛", "s": "I drink milk every day.", "sc": "我每天喝牛奶。"},
+        {"w": "water", "c": "水", "p": "/ˈwɔːtə/", "e": "💧", "s": "Can I have some water?", "sc": "我可以喝点水吗？"},
+        {"w": "juice", "c": "果汁", "p": "/dʒuːs/", "e": "🧃", "s": "I'd like some juice, please.", "sc": "我想要一些果汁。"},
+        {"w": "egg", "c": "鸡蛋", "p": "/eɡ/", "e": "🥚", "s": "I have an egg for breakfast.", "sc": "我早饭吃一个鸡蛋。"},
+        {"w": "rice", "c": "米饭", "p": "/raɪs/", "e": "🍚", "s": "I like rice and fish.", "sc": "我喜欢米饭和鱼。"},
+        {"w": "cake", "c": "蛋糕", "p": "/keɪk/", "e": "🍰", "s": "The birthday cake is big.", "sc": "这个生日蛋糕很大。"},
+        {"w": "fish", "c": "鱼；鱼肉", "p": "/fɪʃ/", "e": "🐟", "s": "I like fish.", "sc": "我喜欢吃鱼。"},
+        {"w": "hamburger", "c": "汉堡包", "p": "/ˈhæmbɜːɡə/", "e": "🍔", "s": "He likes hamburgers.", "sc": "他喜欢汉堡包。"},
+        {"w": "ice cream", "c": "冰淇淋", "p": "/ˌaɪs ˈkriːm/", "e": "🍦", "s": "I'd like an ice cream.", "sc": "我想要一个冰淇淋。"}
+      ],
+      "g": ["g_some", "g_a_an"],
+      "pat": [
+        {"e": "I'd like some juice, please.", "c": "我想要一些果汁。"},
+        {"e": "Have some bread.", "c": "吃些面包吧。"},
+        {"e": "Here you are. — Thank you!", "c": "给你。——谢谢你！"}
+      ],
+      "d": {
+        "t": "Let's talk 我饿了",
+        "lines": [
+          {"s": "A", "e": "I'm hungry, Mum.", "c": "妈妈，我饿了。"},
+          {"s": "B", "e": "Have some bread.", "c": "吃些面包吧。"},
+          {"s": "A", "e": "Thank you. I'd like some milk, please.", "c": "谢谢。我想要些牛奶。"},
+          {"s": "B", "e": "Here you are.", "c": "给你。"},
+          {"s": "A", "e": "Yummy! This bread is good.", "c": "真好吃！这个面包很好吃。"},
+          {"s": "B", "e": "Have some fruit, too.", "c": "再吃点水果吧。"}
+        ]
+      }
+    },
+    {
+      "id": "g3b_m5",
+      "t": "My Clothes",
+      "tc": "我的衣服",
+      "e": "👕",
+      "words": [
+        {"w": "T-shirt", "c": "T恤衫", "p": "/ˈtiː ʃɜːt/", "e": "👕", "s": "I like this white T-shirt.", "sc": "我喜欢这件白色T恤。"},
+        {"w": "shirt", "c": "衬衫", "p": "/ʃɜːt/", "e": "👔", "s": "Dad's shirt is blue.", "sc": "爸爸的衬衫是蓝色的。"},
+        {"w": "skirt", "c": "短裙", "p": "/skɜːt/", "e": "👗", "s": "Her skirt is pink.", "sc": "她的裙子是粉色的。"},
+        {"w": "dress", "c": "连衣裙", "p": "/dres/", "e": "👗", "s": "What a pretty dress!", "sc": "多漂亮的连衣裙！"},
+        {"w": "shorts", "c": "短裤", "p": "/ʃɔːts/", "e": "🩳", "s": "These shorts are too long.", "sc": "这条短裤太长了。"},
+        {"w": "pants", "c": "长裤", "p": "/pænts/", "e": "👖", "s": "My pants are black.", "sc": "我的长裤是黑色的。"},
+        {"w": "shoes", "c": "鞋子", "p": "/ʃuːz/", "e": "👟", "s": "Where are my shoes?", "sc": "我的鞋子在哪里？"},
+        {"w": "socks", "c": "袜子", "p": "/sɒks/", "e": "🧦", "s": "I have new socks.", "sc": "我有新袜子。"},
+        {"w": "hat", "c": "帽子", "p": "/hæt/", "e": "👒", "s": "Put on your hat.", "sc": "戴上你的帽子。"},
+        {"w": "coat", "c": "外套", "p": "/kəʊt/", "e": "🧥", "s": "It's cold. Wear a coat.", "sc": "天冷了，穿件外套。"}
+      ],
+      "g": ["g_plural", "g_this_these"],
+      "pat": [
+        {"e": "This is my new dress.", "c": "这是我的新连衣裙。"},
+        {"e": "These are my shoes.", "c": "这是我的鞋子。"},
+        {"e": "Where are my socks? — They're on the bed.", "c": "我的袜子在哪儿？——在床上。"}
+      ],
+      "d": {
+        "t": "Let's talk 新衣服",
+        "lines": [
+          {"s": "A", "e": "Look at my new dress!", "c": "看我的新连衣裙！"},
+          {"s": "B", "e": "It's pretty!", "c": "真漂亮！"},
+          {"s": "A", "e": "Thank you. Where are my shoes?", "c": "谢谢。我的鞋在哪里？"},
+          {"s": "B", "e": "They're under the bed.", "c": "它们在床底下。"},
+          {"s": "A", "e": "And my hat?", "c": "我的帽子呢？"},
+          {"s": "B", "e": "It's on the chair. Let's go!", "c": "在椅子上。我们走吧！"}
+        ]
+      }
+    },
+    {
+      "id": "g3b_m6",
+      "t": "Big Numbers",
+      "tc": "数字 11-20",
+      "e": "🔟",
+      "words": [
+        {"w": "eleven", "c": "十一", "p": "/ɪˈlevn/", "e": "1️⃣1️⃣", "s": "I see eleven birds.", "sc": "我看见十一只鸟。"},
+        {"w": "twelve", "c": "十二", "p": "/twelv/", "e": "1️⃣2️⃣", "s": "A year has twelve months.", "sc": "一年有十二个月。"},
+        {"w": "thirteen", "c": "十三", "p": "/ˌθɜːˈtiːn/", "e": "1️⃣3️⃣", "s": "She is thirteen.", "sc": "她十三岁。"},
+        {"w": "fourteen", "c": "十四", "p": "/ˌfɔːˈtiːn/", "e": "1️⃣4️⃣", "s": "There are fourteen boys.", "sc": "有十四个男孩。"},
+        {"w": "fifteen", "c": "十五", "p": "/ˌfɪfˈtiːn/", "e": "1️⃣5️⃣", "s": "I have fifteen pencils.", "sc": "我有十五支铅笔。"},
+        {"w": "sixteen", "c": "十六", "p": "/ˌsɪksˈtiːn/", "e": "1️⃣6️⃣", "s": "Sixteen students are here.", "sc": "十六个学生在这里。"},
+        {"w": "seventeen", "c": "十七", "p": "/ˌsevnˈtiːn/", "e": "1️⃣7️⃣", "s": "My cousin is seventeen.", "sc": "我表哥十七岁。"},
+        {"w": "eighteen", "c": "十八", "p": "/ˌeɪˈtiːn/", "e": "1️⃣8️⃣", "s": "Eighteen eggs, please.", "sc": "请给十八个鸡蛋。"},
+        {"w": "nineteen", "c": "十九", "p": "/ˌnaɪnˈtiːn/", "e": "1️⃣9️⃣", "s": "Nineteen kites in the sky.", "sc": "天上有十九只风筝。"},
+        {"w": "twenty", "c": "二十", "p": "/ˈtwenti/", "e": "2️⃣0️⃣", "s": "There are twenty children.", "sc": "有二十个孩子。"}
+      ],
+      "g": ["g_number", "g_plural"],
+      "pat": [
+        {"e": "How many kites? — Fifteen.", "c": "多少只风筝？——十五只。"},
+        {"e": "Let's count from eleven to twenty.", "c": "我们从十一数到二十。"},
+        {"e": "How old is your brother? — He's twelve.", "c": "你哥哥几岁？——他十二岁。"}
+      ],
+      "d": {
+        "t": "Let's talk 数风筝",
+        "lines": [
+          {"s": "A", "e": "Look at the kites!", "c": "看那些风筝！"},
+          {"s": "B", "e": "How many kites?", "c": "有多少只风筝？"},
+          {"s": "A", "e": "Let's count. Eleven, twelve… fifteen!", "c": "我们数数。十一、十二……十五！"},
+          {"s": "B", "e": "Wow, fifteen kites! They're beautiful.", "c": "哇，十五只风筝！它们真美。"},
+          {"s": "A", "e": "That big one is my kite.", "c": "那只大的是我的风筝。"},
+          {"s": "B", "e": "Can I fly it with you?", "c": "我能和你一起放吗？"}
+        ]
+      }
+    }
+  ]
+}
